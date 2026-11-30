@@ -124,5 +124,15 @@
         "noticia": "Primer parche de GTA 6, 01.002.002 (23/11)"
       }
     }
+  },
+  "extra_2026-11-30": {
+    "id": "30_parche2",
+    "postId": "3c18478e-5012-4e8f-8d6b-0a322a91ca7a",
+    "revision": "15ed429f",
+    "uploadId": "f8450423-5c0f-48d8-a093-bb465510a662",
+    "commit_video": "9ef8d1d4b466e6e78431fddfec2a33ae6523433f",
+    "publishAt": "2026-12-01T01:00:00Z",
+    "status": "borrador, pendiente del sí de Vic",
+    "noticia": "Segundo parche de GTA 6, 1.003.000 / TU 930.087.001 (30/11)"
   }
 }
