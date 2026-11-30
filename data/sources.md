@@ -89,3 +89,10 @@
 
 ### 29_pelicula
 - The Ankler (18/11/2026, Lesley Goldberg): según fuentes, Rockstar sigue sin interés en una película de GTA y está más abierta a Red Dead; un agente habló de más de 100 M$ por los derechos; Rockstar no respondió: https://thegta6news.com/news/gta-6-movie-rockstar-rejects-hollywood-red-dead (24/11/2026). Se presenta como reportaje, no como confirmación.
+
+## 30_parche2 (vídeo extra 30/11, consultado 30/11/2026)
+- Segundo parche, 30/11/2026: versión 1.003.000 en PS5 y Xbox Series X|S, despliegue a lo largo del día; tamaño 1,178 GB en PS5 y 2,34 GB en Xbox; lista completa de notas (clima atascado o que cambia muy rápido, bloqueos de progreso en todos los capítulos, misiones que no aparecen, pantallas negras, cierres, framerate en Xbox Series tras Quick Resume, aviso de autoguardado, carreteras borrosas, GPS): https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/ (30/11/2026), que enlaza la nota oficial https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s
+- Viñeta del clima citada literalmente ("Fixed multiple weather-related issues which resulted in weather progression being stuck or transitioning very rapidly"); huracanes no aparecen en las notas: https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/ (30/11/2026)
+- Misma lista como Title Update 930.087.001 (framerate, autoguardado, cierres, carreteras): https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130 (30/11/2026)
+- "Más de cien arreglos": recuento de la lista de Game Rant (~115-120 viñetas); Gaming Route titula "116 fixes" y Talkesport "117 fixes": https://gamingroute.com/gta-6-update-1-003-patch-notes/ ; también Kotaku: https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865
+- La página de soporte de Rockstar no se pudo leer directamente. No se usan en el vídeo los huracanes como arreglo concreto.

@@ -428,3 +428,25 @@ PRON = [
  ("Bobby Moynihan", "bóbi móinijan"), ("Mitico Mario", "mítico mario"), ("The Game Awards", "de guéim awords"), ("The Ankler", "di ánkler"),
  ("Red Dead", "red ded"), ("Sony", "sóni"), ("Dolores", "dolores"), ("Focus", "fócus"), ("ports", "ports"),
 ] + PRON
+
+# ---------------- Vídeo extra 2026-11-30: segundo parche, 1.003.000 / Title Update 930.087.001 ----------------
+VIDEOS2.append(
+ dict(id="30_parche2", title="¿Qué arregla la NUEVA actualización de GTA 6? #Shorts",
+  desc="El 30 de noviembre de 2026 llegó el segundo gran parche de GTA 6: versión 1.003.000 (Title Update 930.087.001) en PS5 y Xbox Series X|S, repartido por fases. Según las notas de Rockstar trae más de cien arreglos: el clima que se quedaba atascado o cambiaba de golpe, misiones bloqueadas o que no aparecían en todos los capítulos, pantallas negras, cierres del juego, el framerate en Xbox Series tras Quick Resume, carreteras borrosas y el GPS. Descarga de unos 1,2 GB en PS5 y 2,3 GB en Xbox. Fuentes: Game Rant, VICE, GamingBible y Kotaku.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #Shorts #GTA6Parche",
+  tags=TAGS0 + ["gta 6 parche", "gta 6 actualización", "nueva actualizacion gta 6", "gta 6 update", "gta 6 1.003", "gta 6 notas del parche", "gta 6 clima", "gta 6 lluvia", "gta 6 huracanes", "gta 6 errores", "gta 6 noticias"],
+  beats=[
+   dict(say="¿Qué arregla la nueva actualización de GTA 6?", scene="studio", fx="title", text="¿QUÉ ARREGLA EL *NUEVO PARCHE*?", sfx="boom"),
+   dict(say="Salió hoy: la versión uno punto cero cero tres. En PS5 y Xbox Series.", scene="city", fx="big", label="30 NOV · SEGUNDO PARCHE", value="1.003", sub="PS5 · Xbox Series X|S", sfx="boom"),
+   dict(say="Y trae más de cien arreglos, según las notas de Rockstar.", scene="studio", fx="counter", label="ARREGLOS", value=100, roll=0.9, prefix="+", sub="según las notas de Rockstar", sfx="riser"),
+   dict(say="Lo más esperado: el clima de Leonida ya no se queda atascado.", scene="night", fx="phone", app="ROCKSTAR", items=[("CLIMA", "Ya no se queda atascado ni cambia de golpe"), ("LEONIDA", "Vuelve el ciclo del tiempo")], sfx="pop"),
+   dict(say="También misiones que no aparecían o te bloqueaban, pantallas negras y cierres.", scene="police", fx="list", items=[("ok", "Misiones bloqueadas"), ("ok", "Pantallas negras"), ("ok", "Cierres del juego")], sfx="slam"),
+   dict(say="En Xbox, los FPS al volver con Quick Resume. Y también carreteras borrosas y el GPS.", scene="highway", fx="list", items=[("ok", "FPS en Xbox"), ("ok", "Carreteras borrosas"), ("ok", "GPS")]),
+   dict(say="Pesa uno coma dos gigas en PS5 y dos coma tres en Xbox. Llega por fases.", scene="city", fx="bars", title="TAMAÑO EN *MB*", fmt="{} MB", bars=[("PS5", 1178), ("Xbox Series", 2340)], sfx="boom"),
+   dict(say="¿Ya volvió la lluvia a tu Vice City?", scene="beach", fx="vs", a="SÍ", b="AÚN NO", sfx="boom"),
+   CTA,
+  ]))
+
+PRON = [
+ ("Quick Resume", "kuik risiúm"),
+] + PRON
