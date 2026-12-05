@@ -29,3 +29,14 @@
 ## Hipótesis lote 29 nov - 5 dic (v2.2)
 - Cambios: todos los títulos son pregunta o búsqueda literal; todos los ganchos abren con pregunta o cifra; fondo nuevo "studio"; gráficos nuevos "gauge" y "phone"; cierre con pregunta al espectador antes del CTA; 25-31 s.
 - Hipótesis: % visto medio ≥ 60 % (ahora 57 %), ≥ 5 vistas de media por vídeo a los 3 días (ahora ~2-4) y al menos 1 comentario en el lote (ahora 0). Comprobar el 5/12. Requisito: que el lote se publique entero.
+
+- **Resultado (5/12):** NO COMPROBADA otra vez: el lote 29 nov - 5 dic no se publicó (sin "sí"). Solo salió el extra 30_parche2 (gancho con pregunta): 57,8 % visto, 3 vistas, 0 comentarios. Cerca del objetivo de 60 %, pero con un solo vídeo no vale como prueba.
+
+## 2026-12-05: informe semanal 3 (ver data/reports/2026-12-05.md)
+- Tercera confirmación: gancho con pregunta ≈ 60 % visto; gancho con afirmación ≈ 24 % (portal 14 %, el peor del canal).
+- Los secretos/easter eggs contados como afirmación retienen mal (29 % y 14 %), aunque son lo más buscado tras el lanzamiento: se cuentan como pregunta con respuesta.
+- Dos lotes seguidos sin "sí" (14 vídeos parados). El único que sale es el extra diario que Vic aprueba al momento.
+
+## Hipótesis lote 6-12 dic (v2.3)
+- Cambios: cierre en bucle que responde al gancho; CTA corto (~1,8 s, antes ~2,5 s); fondos "island" y "stage"; gráficos "keypad", "board" y "card"; secretos y guías como pregunta; 26-35 s.
+- Hipótesis: % visto medio del lote ≥ 55 % (v2 hasta ahora: 48 %) y los vídeos de secretos ≥ 45 % (antes 14-29 %); ≥ 4 vistas de media por vídeo a los 3 días y al menos 1 comentario. Comprobar el 12/12. Requisito: que el lote se publique.

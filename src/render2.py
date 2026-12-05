@@ -206,6 +206,35 @@ class Scenes:
         for cx, cy in ((90, 100), (270, 100)): pd.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], fill=(60, 50, 80, 255))
         return dict(wall=wall, shelf=shelf, tv=tv, desk=desk, pad=pad)
 
+    def mk_island(self):
+        """Isla nocturna (ilustración original): mar oscuro, colina con puerta de búnker y faro."""
+        sky = grad(H, [(0, (2, 6, 20)), (0.4, (8, 24, 48)), (0.6, (20, 60, 80)), (0.64, (6, 16, 24)), (1, (2, 6, 10))], EXT)
+        d = ImageDraw.Draw(sky); r = np.random.default_rng(31)
+        for _ in range(220):
+            x, y = r.uniform(0, EXT), r.uniform(0, 1000); rr = r.choice([1, 1, 2]); d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(255, 255, 255, int(r.uniform(60, 220))))
+        isl = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); idr = ImageDraw.Draw(isl)
+        pts = [(0, 1230)] + [(x, 1230 - 330 * math.exp(-((x - 820) / 330) ** 2) - 60 * math.exp(-((x - 300) / 160) ** 2)) for x in range(0, EXT + 1, 20)] + [(EXT, 1230)]
+        idr.polygon(pts, fill=(4, 12, 14, 255))
+        idr.rectangle([1180, 820, 1196, 1180], fill=(4, 12, 14, 255)); idr.polygon([(1166, 820), (1210, 820), (1188, 780)], fill=(4, 12, 14, 255))
+        door = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(door)
+        dd.rounded_rectangle([770, 1050, 870, 1180], radius=10, fill=(40, 160, 90, 255)); dd.rectangle([886, 1090, 916, 1130], fill=(255, 220, 90, 255))
+        isl.alpha_composite(glow(door, 26, 1.5))
+        water = grad(H - 1230, [(0, (10, 30, 44)), (1, (2, 6, 10))], EXT)
+        return dict(sky=sky, isl=isl, water=water)
+
+    def mk_stage(self):
+        """Escenario de gala (ilustración original): telón, suelo brillante y trofeo genérico."""
+        bg = grad(H, [(0, (6, 2, 14)), (0.5, (30, 8, 40)), (0.72, (12, 4, 20)), (1, (4, 2, 8))], W)
+        d = ImageDraw.Draw(bg)
+        for x in range(0, W, 54): d.line([(x, 0), (x, 1300)], fill=(80, 10, 50, 90), width=22)
+        floor = grad(H - 1300, [(0, (40, 20, 60)), (1, (6, 2, 12))], W); fd = ImageDraw.Draw(floor)
+        for k in range(10): fd.line([(0, 30 + k * 62), (W, 30 + k * 62)], fill=(255, 200, 120, 25), width=2)
+        tro = Image.new("RGBA", (360, 520), (0, 0, 0, 0)); td = ImageDraw.Draw(tro)
+        td.polygon(star_pts(180, 150, 130), fill=YEL + (255,), outline=(120, 80, 0, 255)); td.rectangle([160, 260, 200, 400], fill=(230, 170, 40, 255))
+        td.rounded_rectangle([90, 400, 270, 470], radius=12, fill=(200, 140, 30, 255)); td.rectangle([60, 470, 300, 520], fill=(30, 20, 40, 255))
+        tro = tro.resize((216, 312), Image.LANCZOS)
+        return dict(bg=bg, floor=floor, tro=glow(tro, 24, 1.0))
+
 SC = Scenes()
 
 def background(scene, t, beat_t, pin_state=None):
@@ -303,6 +332,35 @@ def background(scene, t, beat_t, pin_state=None):
         sl = int((t * 120) % 460); d.rectangle([tvx + 30, 930 + sl, tvx + 830, 936 + sl], fill=(255, 255, 255, 40))
         fr.alpha_composite(c["desk"].crop((ox, 0, ox + W, c["desk"].height)), (0, 1430))
         fr.alpha_composite(c["pad"], (W // 2 - 180, 1610 + int(5 * math.sin(t * 2))))
+        return fr
+    if scene == "island":
+        c = SC.get("island"); ox = int(200 + 110 * math.sin(t * 0.2))
+        fr = c["sky"].crop((ox // 3, 0, ox // 3 + W, H)).copy()
+        bm = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(bm); lx, ly = 1188 - ox, 800; ang = t * 0.9
+        for k, w_ in ((0, 0.10), (math.pi, 0.10)):
+            a1, a2 = ang + k - w_, ang + k + w_; L = 1600
+            bd.polygon([(lx, ly), (lx + L * math.cos(a1), ly + 0.35 * L * math.sin(a1)), (lx + L * math.cos(a2), ly + 0.35 * L * math.sin(a2))], fill=(255, 240, 180, 50))
+        fr.alpha_composite(bm.filter(ImageFilter.GaussianBlur(14)))
+        fr.alpha_composite(c["isl"].crop((ox, 0, ox + W, H))); fr.alpha_composite(c["water"].crop((ox, 0, ox + W, c["water"].height)), (0, 1230))
+        d = ImageDraw.Draw(fr)
+        for k in range(20):
+            y = 1250 + k * 34 + (t * 30 % 34); xs = (k * 197 + t * (25 + k * 4)) % (W + 200) - 100
+            d.line([(xs, y), (xs + 80 + k * 8, y)], fill=(120, 220, 220, 70), width=3)
+        d.ellipse([lx - 16, ly - 16, lx + 16, ly + 16], fill=(255, 240, 180, 255))
+        return fr
+    if scene == "stage":
+        c = SC.get("stage"); fr = c["bg"].copy(); fr.alpha_composite(c["floor"], (0, 1300))
+        sp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sp)
+        for k, (x0, col) in enumerate(((120, (255, 80, 180)), (540, (255, 230, 150)), (960, (80, 220, 255)))):
+            sw = math.sin(t * (0.8 + 0.2 * k) + k * 2) * 380; xb = x0 + sw
+            sd.polygon([(x0 - 30, -20), (x0 + 30, -20), (xb + 230, 1500), (xb - 230, 1500)], fill=col + (60,))
+            sd.ellipse([xb - 240, 1440, xb + 240, 1560], fill=col + (90,))
+        fr.alpha_composite(sp.filter(ImageFilter.GaussianBlur(18)))
+        fr.alpha_composite(c["tro"], (W // 2 - c["tro"].width // 2, 1560 + int(8 * math.sin(t * 2))))
+        d = ImageDraw.Draw(fr); r = np.random.default_rng(int(t * 0) + 5)
+        for k in range(40):  # confeti dorado
+            x = (k * 97 + 30 * math.sin(t + k)) % W; y = (k * 211 + t * (90 + k * 3)) % 1400; ww = 6 + k % 4
+            d.rectangle([x, y, x + ww, y + ww * 2], fill=(YEL if k % 3 else PINK) + (200,))
         return fr
     raise ValueError(scene)
 
@@ -504,6 +562,46 @@ class Beat:
                 if who: md.text((26, y), who, font=F(36, "black"), fill=PINK); y += 46
                 for l in lines: md.text((26, y), l, font=f, fill=(20, 10, 30)); y += 56
                 c["msgs"].append(m)
+        elif fx == "keypad":
+            c["label"] = label(b.get("label", "INTRODUCE EL CÓDIGO")); c["keys"] = {}
+            for k_ in list("123456789") + ["*", "0", "#"]:
+                for on in (False, True):
+                    im = Image.new("RGBA", (190, 150), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+                    d.rounded_rectangle([4, 4, 186, 146], radius=22, fill=((255, 214, 64, 255) if on else (24, 18, 40, 235)), outline=(CYAN if not on else WHITE) + (255,), width=6)
+                    f = F(96); d.text((95 - f.getlength(k_) / 2, 4), k_, font=f, fill=BLACK if on else WHITE); c["keys"][(k_, on)] = im
+            if b.get("sub"): c["sub"] = simple(b["sub"], 52, WHITE, "black", stroke=5, max_w=960)
+        elif fx == "board":
+            bd_ = Image.new("RGBA", (980, 1040), (0, 0, 0, 0)); d = ImageDraw.Draw(bd_)
+            d.rounded_rectangle([0, 0, 980, 1040], radius=24, fill=(120, 80, 50, 255), outline=(60, 36, 20, 255), width=18)
+            rr = np.random.default_rng(4)
+            for _ in range(700):
+                x, y = rr.uniform(20, 960), rr.uniform(20, 1020); d.point((x, y), fill=(90, 58, 34, 255))
+            c["board"] = bd_; c["head"] = simple(b.get("head", ""), 110, RED, max_w=900) if b.get("head") else None
+            c["notes"] = []; cols = [(255, 240, 120), (255, 180, 210), (170, 240, 255), (255, 255, 255)]
+            for i, txt in enumerate(b["notes"]):
+                f = F(46, "xbold"); words = txt.split(); lines, cur = [], ""
+                for w_ in words:
+                    if f.getlength((cur + " " + w_).strip()) > 330: lines.append(cur); cur = w_
+                    else: cur = (cur + " " + w_).strip()
+                lines.append(cur); hh = 60 + 56 * len(lines)
+                n_ = Image.new("RGBA", (400, hh), (0, 0, 0, 0)); nd = ImageDraw.Draw(n_)
+                nd.rectangle([0, 0, 400, hh], fill=cols[i % 4] + (255,)); y = 34
+                for l in lines: nd.text((200 - f.getlength(l) / 2, y), l, font=f, fill=(20, 10, 30)); y += 56
+                nd.ellipse([186, 4, 214, 32], fill=RED + (255,))
+                c["notes"].append(n_.rotate([-6, 5, -3, 7, -5][i % 5], expand=True, resample=Image.BICUBIC))
+        elif fx == "card":
+            cd = Image.new("RGBA", (600, 860), (0, 0, 0, 0)); d = ImageDraw.Draw(cd)
+            tier = b.get("tier", "ROOKIE"); col = {"ROOKIE": CYAN, "ORO": YEL, "PLATA": (220, 220, 235), "BRONCE": (205, 127, 50)}.get(tier, PINK)
+            d.rounded_rectangle([0, 0, 600, 860], radius=36, fill=col + (255,)); d.rounded_rectangle([26, 26, 574, 834], radius=24, fill=(30, 12, 50, 255))
+            inner = grad(560, [(0, (255, 80, 160)), (0.6, (255, 170, 90)), (1, (60, 20, 90))], 500); cd.alpha_composite(inner, (50, 50)); d = ImageDraw.Draw(cd)
+            d.ellipse([230, 140, 370, 280], fill=(20, 8, 30, 255)); d.rounded_rectangle([180, 290, 420, 610], radius=70, fill=(20, 8, 30, 255))
+            d.polygon(star_pts(470, 120, 50), fill=YEL + (255,), outline=BLACK + (255,))
+            f = F(78); d.text((300 - f.getlength(tier) / 2, 630), tier, font=f, fill=col); f2 = F(40, "black"); nm = b.get("name", "ATLETA FICTICIO")
+            d.text((300 - f2.getlength(nm) / 2, 740), nm, font=f2, fill=WHITE)
+            c["card"] = glow(cd, 30, 1.0); c["back"] = Image.new("RGBA", cd.size, (0, 0, 0, 0)); bd2 = ImageDraw.Draw(c["back"])
+            bd2.rounded_rectangle([0, 0, 600, 860], radius=36, fill=col + (255,)); bd2.rounded_rectangle([26, 26, 574, 834], radius=24, fill=(20, 8, 30, 255))
+            bd2.polygon(star_pts(300, 430, 170), fill=col + (255,), outline=BLACK + (255,)); f = F(150); bd2.text((300 - f.getlength("6") / 2, 330), "6", font=f, fill=BLACK)
+            if b.get("sub"): c["sub"] = simple(b["sub"], 52, WHITE, "black", stroke=5, max_w=960)
         elif fx == "cta":
             c["name"] = simple(CHANNEL, 140, WHITE); c["handle"] = simple(HANDLE, 64, CYAN, "black", stroke=5)
             c["btn"] = label("SÍGUEME", RED); c["btn"] = c["btn"].resize((c["btn"].width * 2, c["btn"].height * 2), Image.LANCZOS)
@@ -616,6 +714,38 @@ class Beat:
                 t0 = 0.25 + span * i / n; s, a = slam(t, t0, 0.22)
                 if a > 0: paste(fr, m, W / 2, y + m.height / 2, s, a)
                 y += m.height + 26
+        elif fx == "keypad":
+            s, a = slam(t, 0.0, 0.25); paste(fr, c["label"], W / 2, 300, 1, a)
+            code = b["code"]; n = len(code); t1 = b.get("t1", 0.5); dt = b.get("dt", 0.32); typed = sum(1 for i in range(n) if t >= t1 + i * dt)
+            d = ImageDraw.Draw(fr); ok = typed >= n and t > t1 + n * dt + 0.15
+            d.rounded_rectangle([190, 380, 890, 560], radius=30, fill=(6, 20, 12, 240), outline=((GREEN if ok else CYAN) + (255,)), width=8)
+            txt = " ".join(code[:typed] + "_" * (n - typed)); key = ("kd", txt, ok)
+            if key not in c: c[key] = glow(simple(txt if not ok else b.get("ok", "ABIERTO"), 140, GREEN if ok else YEL, max_w=660), 20, 0.8)
+            paste(fr, c[key], W / 2, 470, 1, 1)
+            last = code[typed - 1] if typed and t < t1 + (typed - 1) * dt + 0.2 else None
+            keys = list("123456789") + ["*", "0", "#"]
+            for i, k_ in enumerate(keys):
+                x = W / 2 + (i % 3 - 1) * 210; y = 680 + (i // 3) * 165; on = (k_ == last)
+                paste(fr, c["keys"][(k_, on)], x, y, 1.08 if on else 1, 1)
+            if "sub" in c: paste(fr, c["sub"], W / 2, 1300, 1, slam(t, 0.3, 0.3)[1])
+        elif fx == "board":
+            e = ease(t / 0.3); paste(fr, c["board"], W / 2, 760 + 300 * (1 - e), 1, min(1, t * 4))
+            pos = [(300, 420), (780, 470), (290, 900), (790, 920), (540, 1130)]
+            if c["head"] is not None:
+                s, a = slam(t, 0.1); paste(fr, c["head"], W / 2, 640, s, a, rot=-4)
+            n = len(c["notes"]); span = max(0.4, self.dur - 0.9); d = ImageDraw.Draw(fr); shown = []
+            for i, m in enumerate(c["notes"]):
+                t0 = 0.3 + span * i / n; s, a = slam(t, t0, 0.2)
+                if a > 0: shown.append(pos[i % 5])
+            for i in range(1, len(shown)): d.line([shown[i - 1], shown[i]], fill=RED + (230,), width=6)
+            for i, m in enumerate(c["notes"]):
+                t0 = 0.3 + span * i / n; s, a = slam(t, t0, 0.2)
+                if a > 0: paste(fr, m, pos[i % 5][0], pos[i % 5][1], s, a)
+        elif fx == "card":
+            fl = b.get("flip", 0.6); p = ease(t / fl); ang = math.pi * (1 - p); sx = abs(math.cos(ang)); img = c["back"] if ang > math.pi / 2 else c["card"]
+            if sx > 0.02:
+                sc = img.resize((max(2, int(img.width * sx)), img.height), Image.BILINEAR); paste(fr, sc, W / 2, 760 + 18 * math.sin(t * 2.2), 1, 1, rot=int(4 * math.sin(t * 1.5)))
+            if "sub" in c: paste(fr, c["sub"], W / 2, 1270, 1, slam(t, fl, 0.3)[1])
         elif fx == "cta":
             s, a = slam(t, 0.0, 0.3); paste(fr, c["star"], W / 2, 430, s, a, rot=int(10 * math.sin(t * 2.5)))
             s, a = slam(t, 0.15); paste(fr, c["name"], W / 2, 700, s, a); paste(fr, c["handle"], W / 2, 820, 1, slam(t, 0.25)[1])
@@ -651,7 +781,7 @@ class Video:
         fr = background(bt.b["scene"], T, t, bt.pin_state)
         fr.alpha_composite(vignette())
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        bt.fg(layer, t + ((0.6 if bt.b["fx"] not in ("counter", "bars", "gauge") else 0.35) if bi == 0 else 0)); bt.caption(layer, max(t, 0.07) if bi == 0 else t)
+        bt.fg(layer, t + ((0.6 if bt.b["fx"] not in ("counter", "bars", "gauge", "keypad", "card") else 0.35) if bi == 0 else 0)); bt.caption(layer, max(t, 0.07) if bi == 0 else t)
         dx = dy = 0
         if bt.shake_t is not None and t < 0.35:
             k = (1 - t / 0.35) * 18; dx, dy = int(rng.uniform(-k, k)), int(rng.uniform(-k, k))

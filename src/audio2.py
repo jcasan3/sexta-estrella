@@ -53,6 +53,13 @@ def sfx(name):
     if name == "pop":
         n = int(0.15 * SR); t = np.arange(n) / SR
         return np.sin(2 * np.pi * (900 - 500 * t / 0.15) * t) * np.exp(-t * 30) * 0.5
+    if name == "keys":  # cuatro pitidos de teclado + confirmación
+        n = int(3.6 * SR); out = np.zeros(n)
+        for i in range(4):
+            st = int((1.2 + i * 0.45) * SR); tt = np.arange(int(0.09 * SR)) / SR; out[st:st + len(tt)] += np.sin(2 * np.pi * 1400 * tt) * np.exp(-tt * 30) * 0.35
+        st = int((1.2 + 4 * 0.45 + 0.15) * SR); tt = np.arange(int(0.35 * SR)) / SR
+        out[st:st + len(tt)] += (np.sin(2 * np.pi * 880 * tt) + np.sin(2 * np.pi * 1320 * tt)) * np.exp(-tt * 8) * 0.25
+        return out
     if name == "tick":
         n = int(0.06 * SR); t = np.arange(n) / SR
         return np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 80) * 0.3
@@ -62,8 +69,8 @@ def sfx(name):
 def music(dur, seed=0):
     bpm = 112; beat = 60 / bpm; n = int(dur * SR) + SR; t = np.arange(n) / SR
     out = np.zeros(n, np.float32); f = lambda m: 440 * 2 ** ((m - 69) / 12)
-    progs = [[[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]], [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]]]
-    chords = progs[seed % 2]; bar = beat * 4
+    progs = [[[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]], [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]], [[52, 55, 59], [48, 52, 55], [43, 47, 50], [50, 54, 57]]]
+    chords = progs[seed % len(progs)]; bar = beat * 4
     for i in range(int(dur / bar) + 2):
         ch = chords[i % 4]; s = int(i * bar * SR); e = min(n, int((i + 1) * bar * SR))
         if s >= n: break

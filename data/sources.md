@@ -96,3 +96,33 @@
 - Misma lista como Title Update 930.087.001 (framerate, autoguardado, cierres, carreteras): https://www.gamingbible.com/news/gta-6-patch-notes-update-930087001-framerate-autosave-017690-20261130 (30/11/2026)
 - "Más de cien arreglos": recuento de la lista de Game Rant (~115-120 viñetas); Gaming Route titula "116 fixes" y Talkesport "117 fixes": https://gamingroute.com/gta-6-update-1-003-patch-notes/ ; también Kotaku: https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865
 - La página de soporte de Rockstar no se pudo leer directamente. No se usan en el vídeo los huracanes como arreglo concreto.
+
+## Lote 6-12 dic (consultado 5/12/2026)
+
+### 31_bunker
+- Frampton Islands, puerta verde en la colina, código 3612, cartel "Water Analysis and Testing", cuerpo(s) que cambian si terminaste The Final Flush, sin recompensa conocida: https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/ (4/12/2026)
+- Extremo noreste de Lummox County, código 3612 sacado por fuerza bruta de la comunidad (sin pista en el juego), sin botín: https://xboxplay.games/gta-6/gta-6-frampton-island-bunker-code-location-amp-loot-77589 (26/11/2026)
+
+### 32_ovni
+- Foto del Lil' Probe Inn en San Andreas Definitive Edition (2021); la casa está en Belville; la encontró Jared (Discord del proyecto de mapeo): https://kotaku.com/turns-out-gta-san-andreas-remastered-was-teasing-gta-6-back-in-2021-2000758132 (18/11/2026)
+- Mural "IT'S A SIMULATION", notas ("Why can't I leave Leonida???", "Identical People" 140, "Who is L, who is J?", "Number 6 - what does it mean?"), dueño ausente, folletos de un barco: https://pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much (20/11/2026) y https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/gta-6-ufo-house-conspiracy-board-easter-egg (22/11/2026)
+
+### 33_hyde
+- Hyde Island (norte de Lummox County), dardo tranquilizante, contenedor, collar explosivo, cazador con visión nocturna, perro Caesar con luz roja, escopeta en el puesto, 15.000 $, Island Poacher FF-50 que hay que recoger del cuerpo: https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/ (30/11/2026)
+- Confirmación (y aviso de que algunas guías dan otras cifras, por eso "unos" 15.000 $): https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island
+
+### 34_goty
+- 8 nominaciones (GOTY, Acción/Aventura, Dirección de Arte, Diseño de Audio, Dirección, Narrativa, Actuación de Manni L. Perez, Banda Sonora y Música); gala el 10 de diciembre: https://www.shacknews.com/article/151383/gta-6-the-game-awards-2026-nominations (17/11/2026) y https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/ (17/11/2026)
+- Nominados a GOTY: GTA VI, 007 First Light, Resident Evil Requiem, Control Resonant, Phantom Blade Zero, The Legend of Zelda: Ocarina of Time: https://www.esquireindia.co.in/tech-and-auto/gaming/from-gta-6-007-resident-evil-requiem-to-control-resonant-here-are-6-goty-nominees-at-tga-2026 (act. 27/11/2026) y VGC (arriba)
+
+### 35_arbol
+- Old Goliath en Ambrosia (noroeste de Kelly County, junto a armería y gasolinera), hacen falta los dos y un cuchillo, iniciales J+L, escena especial y sube el medidor de romance; clip de @SicklyTheNinJa (2/12): https://www.playstationlifestyle.net/2026/12/03/gta-6-old-goliath-relationship-boost-easter-egg (3/12/2026). No se da cifra del aumento (la fuente no la da).
+
+### 36_musica
+- Grand Theft Auto VI: Original Score de Justice, 11 dic, 30 temas, ~3 horas, doble CD, triple vinilo y vinilo transparente limitado; distinto del álbum con licencia del 20 nov: https://gamerant.com/gta-6-original-score-release-december-11-2026/ (26/11/2026)
+- Adelantos "Pusher" y "Flower in a Hurricane", formatos: https://primagames.com/news/gta-6s-original-score-gets-december-release-date-vinyl-and-cd-editions-announced
+
+### 37_cartas
+- Panini + Rockstar, anuncio 24/11, salida en diciembre sin fecha exacta, 4 sobres de 4 cartas por caja, Bronze Legend (49), Silver Legend (25), Gold 1/1, precio y países sin anunciar, 480 cartas en 18 colecciones en el juego, se venden en casas de empeño: https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/
+- No sirven en el juego; reparto medio por caja: https://screenrant.com/gta-6-post-launch-panini-collection-december-2026/ (26/11/2026)
+- Descartado: el "coche invisible" (fuente sin respaldo, sin comentario de Rockstar) y el rumor de parche el 7 de diciembre.
