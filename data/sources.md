@@ -126,3 +126,9 @@
 - Panini + Rockstar, anuncio 24/11, salida en diciembre sin fecha exacta, 4 sobres de 4 cartas por caja, Bronze Legend (49), Silver Legend (25), Gold 1/1, precio y países sin anunciar, 480 cartas en 18 colecciones en el juego, se venden en casas de empeño: https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/
 - No sirven en el juego; reparto medio por caja: https://screenrant.com/gta-6-post-launch-panini-collection-december-2026/ (26/11/2026)
 - Descartado: el "coche invisible" (fuente sin respaldo, sin comentario de Rockstar) y el rumor de parche el 7 de diciembre.
+
+## 38_parche3 (vídeo extra 9/12, consultado 9/12/2026)
+- Tercer parche, 8/12/2026, PS5 y Xbox Series X|S; ~612 MB en PS5 y ~1,5 GB en Xbox; arreglos: Fully Catered (duplicada y cierre al terminar), Power Play (fotografiar objetivos y girar la pizarra), The Cartel Heist (bolsas de explosivos desaparecen al morir), autoguardado, heat haze, modelos invisibles/fusionados, atasco en Joey's Mod Shop, atravesar el mapa con el móvil, nivel de búsqueda, enlaces de la tienda, LOD, textos; notas confirmadas en Rockstar Support según la fuente; el truco de dinero lo comprobó el autor (Rockstar no lo menciona): https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/ (8/12/2026)
+- Misma lista de arreglos: https://www.thebiglead.com/gta-6-patch-notes-december-8/ y https://happygamer.com/gta-6-patch-fixes-fully-catered-power-play-cartel-heist-193626/ (8/12/2026)
+- Truco de dinero parcheado "it seems": https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/
+- No usado: número de versión (GamesRadar da 930.087.001, el mismo que el parche del 30/11; dudoso) y los "archivos de nieve" (datamine, no confirmado).

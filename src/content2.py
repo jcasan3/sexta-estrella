@@ -567,3 +567,27 @@ PRON = [
  ("Control Resonant", "control résonant"), ("Phantom Blade Zero", "fántom bleid zíro"), ("Zelda Ocarina of Time", "zelda ocarina of taim"),
  ("Ambrosia", "ambrosia"), ("2021", "dos mil veintiuno"),
 ] + PRON
+
+# ---------------- Extra 2026-12-09: tercer parche (8 dic) ----------------
+VIDEOS2 += [
+ dict(id="38_parche3", title="¿Te bloqueó una misión en GTA 6? Ya hay parche #Shorts",
+  desc="El 8 de diciembre de 2026 llegó el tercer parche de GTA 6 en PS5 y Xbox Series X|S (unos 612 MB en PS5 y 1,5 GB en Xbox, según GamesRadar). Arregla tres misiones que se rompían: Fully Catered (aparecía dos veces y el juego se cerraba al terminarla), Power Play (no dejaba fotografiar los objetivos ni girar la pizarra) y The Cartel Heist (desaparecían las bolsas de explosivos al morir). También el autoguardado, el nivel de búsqueda mal aplicado, quedarte atrapado en el taller de Joey, personajes invisibles o fusionados y atravesar el mapa al usar el móvil. Además, GamesRadar comprobó que un truco de dinero conocido ya no funciona. Fuentes: GamesRadar, The Big Lead y HappyGamer (8 dic 2026).",
+  hashtags="#GTA6 #GTAVI #GTA6Español #Shorts #GTA6Parche",
+  tags=TAGS0 + ["gta 6 parche", "gta 6 actualización", "gta 6 update 8 diciembre", "gta 6 nueva actualizacion", "gta 6 mision bugeada", "gta 6 fully catered", "gta 6 power play", "gta 6 cartel heist", "gta 6 truco de dinero", "gta 6 notas del parche", "gta 6 noticias"],
+  beats=[
+   dict(say="¿Te bloqueó una misión en GTA 6? Rockstar acaba de arreglarlo.", scene="police", fx="title", text="¿MISIÓN *BLOQUEADA*?", sfx="boom"),
+   dict(say="Es el tercer parche. Llegó el ocho de diciembre.", scene="city", fx="timeline", points=[("30 NOV", "PARCHE 2"), ("8 DIC", "PARCHE 3")], sfx="riser"),
+   dict(say="Fully Catered salía dos veces y se cerraba. Power Play no dejaba girar la pizarra.", scene="night", fx="phone", app="MISIONES", items=[("FULLY CATERED", "Salía dos veces y se cerraba"), ("POWER PLAY", "No dejaba girar la pizarra")], sfx="pop"),
+   dict(say="En The Cartel Heist, al morir, desaparecían los explosivos.", scene="police", fx="big", label="THE CARTEL HEIST", value="EXPLOSIVOS", sub="ya no desaparecen al morir", sfx="boom"),
+   dict(say="Y ojo: según GamesRadar, un truco de dinero ya no funciona.", scene="studio", fx="big", label="TRUCO DE DINERO", value="PARCHEADO", sub="según pruebas de GamesRadar", sfx="slam"),
+   dict(say="También el autoguardado, el nivel de búsqueda y el taller de Joey.", scene="highway", fx="list", items=[("ok", "Autoguardado"), ("ok", "Nivel de búsqueda"), ("ok", "Taller de Joey")]),
+   dict(say="Pesa seiscientos megas en PS5 y uno coma cinco gigas en Xbox.", scene="city", fx="bars", title="TAMAÑO EN *MB*", bars=[("PS5", 612), ("Xbox Series", 1500)], vlabels=["612 MB", "~1,5 GB"], sfx="boom"),
+   dict(say="¿Misión bloqueada? Actualiza y vuelve a intentarlo. ¿Te pasó?", scene="beach", fx="vs", a="ME PASÓ", b="NADA", sfx="boom"),
+   CTA2,
+  ]),
+]
+
+PRON = [
+ ("Fully Catered", "fúli quéiterd"), ("Power Play", "páuer plei"), ("The Cartel Heist", "de cartel jáist"),
+ ("GamesRadar", "guéims réidar"), ("Joey", "yói"),
+] + PRON
