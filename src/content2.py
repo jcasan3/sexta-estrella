@@ -591,3 +591,23 @@ PRON = [
  ("Fully Catered", "fúli quéiterd"), ("Power Play", "páuer plei"), ("The Cartel Heist", "de cartel jáist"),
  ("GamesRadar", "guéims réidar"), ("Joey", "yói"),
 ] + PRON
+
+# Extra 11/12/2026: GTA 6 gana el GOTY en The Game Awards 2026 (10 dic)
+VIDEOS2 += [
+ dict(id="39_goty_gana", title="¿GTA 6 ganó el Juego del Año? (The Game Awards 2026) #Shorts",
+  desc="Sí: Grand Theft Auto VI ganó el Juego del Año en The Game Awards 2026, celebrados el 10 de diciembre en el Peacock Theater de Los Ángeles. Se llevó 8 premios: Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Acción/Aventura, Mejor Diseño de Audio, Mejor Banda Sonora y Música, Mejor Actuación para Manni L. Perez (Lucía) y Player's Voice, el premio que vota el público. Y la banda sonora original de Justice sale hoy, 11 de diciembre. Fuentes: GamesRadar y Seoul Economic Daily (11 dic 2026), ABC News.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #Shorts #TheGameAwards",
+  tags=TAGS0 + ["gta 6 goty", "gta 6 juego del año", "the game awards 2026", "the game awards 2026 ganadores", "game awards 2026 goty", "gta 6 premios", "gta 6 game awards", "manni l perez", "gta 6 lucia", "gta 6 noticias"],
+  beats=[
+   dict(say="¿GTA 6 ganó el Juego del Año? Ganó eso... y siete premios más.", scene="stage", fx="stars", text="¿GANÓ EL *GOTY*?", sfx="boom"),
+   dict(say="Anoche, en The Game Awards, se llevó ocho premios. El gran ganador de la gala.", scene="stage", fx="counter", label="PREMIOS", value=8, roll=0.7, sub="The Game Awards 2026 · 10 dic", sfx="riser"),
+   dict(say="Juego del año, mejor dirección, mejor narrativa y mejor acción y aventura.", scene="stage", fx="list", items=[("star", "Juego del año"), ("star", "Dirección"), ("star", "Narrativa"), ("star", "Acción y aventura")]),
+   dict(say="En sonido arrasó: mejor diseño de audio y mejor banda sonora.", scene="studio", fx="list", items=[("ok", "Diseño de audio"), ("ok", "Banda sonora y música")], sfx="pop"),
+   dict(say="Y Manni L. Perez, la voz de Lucía, ganó mejor actuación.", scene="beach", fx="big", label="MEJOR ACTUACIÓN", value="LUCÍA", sub="Manni L. Perez", sfx="boom"),
+   dict(say="El octavo lo votó el público: Player's Voice.", scene="city", fx="stamp", text="PÚBLICO", sfx="slam"),
+   dict(say="Y la música de Justice que acaba de ganar sale hoy.", scene="night", fx="timeline", points=[("10 DIC", "GOTY"), ("11 DIC", "LA MÚSICA")], sfx="riser"),
+   dict(say="Así que sí: GTA 6 es el Juego del Año. ¿Se lo merecía?", scene="stage", fx="vs", a="SÍ", b="NO", sfx="boom"),
+   CTA2,
+  ]),
+]
+PRON = [("Player's Voice", "pléiers vóis"), ("Peacock", "pícok")] + PRON

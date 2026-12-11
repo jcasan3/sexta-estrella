@@ -132,3 +132,10 @@
 - Misma lista de arreglos: https://www.thebiglead.com/gta-6-patch-notes-december-8/ y https://happygamer.com/gta-6-patch-fixes-fully-catered-power-play-cartel-heist-193626/ (8/12/2026)
 - Truco de dinero parcheado "it seems": https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/
 - No usado: número de versión (GamesRadar da 930.087.001, el mismo que el parche del 30/11; dudoso) y los "archivos de nieve" (datamine, no confirmado).
+
+## 39_goty_gana (vídeo extra 11/12, consultado 11/12/2026)
+- GTA VI gana 8 premios en The Game Awards 2026 (10/12, Peacock Theater, Los Ángeles): Juego del Año, Actuación (Manni L. Perez, Lucía), Banda Sonora y Música, Dirección, Diseño de Audio, Narrativa, Acción/Aventura y Player's Voice: https://www.gamesradar.com/news/live/game-awards-2026-live-coverage-everything-announced/ (11/12/2026)
+- 8 premios incluido GOTY, gala el 10/12: https://en.sedaily.com/business/2026/12/11/gta-6-sweeps-8-awards-at-tga-2026-including-game-of-the-year (11/12/2026)
+- Titular "Grand Theft Auto VI wins Game of the Year"; Actuación, Banda Sonora y Diseño de Audio confirmados en el directo: https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136
+- Banda sonora de Justice el 11/12: ver 36_musica.
+- No usado: "récord de premios en la historia de TGA" (Sedaily lo dice, pero Clair Obscur ganó 9 en 2025) ni cualquier anuncio de GTA Online/PC (no hubo).

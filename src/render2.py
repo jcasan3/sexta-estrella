@@ -646,7 +646,7 @@ class Beat:
                 da, lb = c["pts"][i]; paste(fr, da, x, y - 150, s, a); paste(fr, lb, x, y + 140, s, a)
         elif fx == "stars":
             for i, l in enumerate(c["title"]):
-                s, a = slam(t, 0.05); paste(fr, l, W / 2, 480 + i * (l.height - 20), s, a)
+                s, a = slam(t, 0.05); n = len(c["title"]); paste(fr, l, W / 2, 480 - (n - 1) * (l.height - 20) * 0.6 + i * (l.height - 20), s, a)
             for i in range(6):
                 on = t > 0.4 + i * 0.22; img = self.cache.setdefault(("st", on), star_img(150, on))
                 sc = 1.0
