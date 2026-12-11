@@ -193,6 +193,16 @@
    "publishAt": "2026-12-10T01:00:00Z",
    "commit": "92af4504a8ce8db1235af4af9a4f173bf68a6890",
    "status": "borrador, pendiente del sí de Vic (9/12)"
+  },
+  {
+   "id": "39_goty_gana",
+   "postId": "9bea503a-eb8d-4814-8969-ecfb240b94d2",
+   "revision": "e21379ce",
+   "uploadId": "194dccf8-e23e-459c-a724-6a2e29306d98",
+   "publishAt": "2026-12-12T01:00:00Z",
+   "commit": "edbb225652ea3ee4e85c6f21a687b5c7f28952b3",
+   "noticia": "GTA 6 gana el GOTY y 8 premios en The Game Awards 2026 (10/12)",
+   "status": "borrador, pendiente del sí de Vic (11/12)"
   }
  ]
 }
