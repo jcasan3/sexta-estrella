@@ -139,3 +139,37 @@
 - Titular "Grand Theft Auto VI wins Game of the Year"; Actuación, Banda Sonora y Diseño de Audio confirmados en el directo: https://www.abc.net.au/news/2026-12-11/game-awards-2026-live-updates/105728136
 - Banda sonora de Justice el 11/12: ver 36_musica.
 - No usado: "récord de premios en la historia de TGA" (Sedaily lo dice, pero Clair Obscur ganó 9 en 2025) ni cualquier anuncio de GTA Online/PC (no hubo).
+
+## Lote 13-19 dic (consultado 12/12/2026)
+
+### 40_pc_estafa
+- Malware con descargas falsas de GTA VI para PC: tres casos (cargador AutoIt con ladrón de contraseñas y cookies del navegador, sesiones de Steam y Roblox; backdoor en Rust; REVSTEALER vía MSI), distribuidos por webs piratas, Google, YouTube y GitHub; páginas que piden pausar Defender y pegar un comando de PowerShell; "There is no official PC version of GTA 6, and Rockstar has not announced a date": https://www.huntress.com/blog/gta-vi-malware (10/12/2026)
+- Descargas falsas de PC, regalos falsos, tiendas falsas; sin versión móvil ("any APK or app-store listing is fake"); "GTA 6 is available on PlayStation 5 and Xbox Series X|S only"; qué hacer si lo descargaste: https://www.mcafee.com/blogs/mcafee-news/gta-6-meccha-chameleon-gaming-scams-fall-gaming-releases/ (19/11/2026)
+
+### 41_alien
+- Desde el capítulo 2, de noche, al noroeste del Starlet Motel (Kelly County), auto abandonado con puertas abiertas y luces; rastro de ropa; abducción; sueño; edificio en el pantano de Pelican Valley, al sur de Hamlet; código que varía según el jugador; rescate del alien; salud, resistencia y concentración permanentes; logro "The Truth Is Out There": https://www.player.one/gta-6-secret-ufo-quest-unlocks-hidden-achievement-three-permanent-stat-upgrades-164781 (9/12/2026)
+- Relato en primera persona: auto averiado, ropa, luz, sueño, alien en un tubo, la nave lo recoge, la policía llega y la nave la destruye, "permanent stat boost to her health, stamina, and focus": https://aftermath.site/alien-abduction-gta-6-cows/ (25/11/2026)
+- Disparar al alien: alarma, gas, la nave mata al protagonista; clip viral de @xGarbett en X: https://www.playstationlifestyle.net/2026/12/07/gta-6-alien-easter-egg-secret-bunker (7/12/2026). Solo una fuente: en el vídeo se presenta como "en un clip viral".
+
+### 42_ajustes
+- Desenfoque de movimiento 0, sacudida de cámara desactivada, HDR + calibración, modo juego en la tele y suavizado de movimiento apagado; sin modos gráficos, 30 FPS en todas las consolas, también PS5 Pro: https://keengamer.com/articles/guides/best-gta-6-settings-to-change-first-motion-blur-aim-and-ps5-pro (18/11/2026)
+- Desenfoque en Settings > Display con niveles; en OLED a 30 FPS puede verse a saltos; algunos recomiendan 4-6; PS5 Pro bloqueado a 30 FPS (Digital Foundry): https://www.techradar.com/gaming/dont-overlook-this-gta-6-graphics-setting-on-your-oled-tv-gamers-report-that-motion-blur-could-be-the-key-to-solving-30fps-frame-rate-choppiness-for-some (19/11/2026)
+- Motion Blur Strength 0, Camera Shake Off, HDR On: https://www.dexerto.com/wikis/gta-6/best-console-settings/ (sin fecha)
+
+### 43_tortugas
+- East Lummox County, al sur del lago Tallaloko y debajo de la plantación ilegal M7; después de las 22:00; cuatro tortugas, una rata y dos cajas de pizza vacías; la rata puede huir; escaneo con Waink de la grieta con líquido verde: https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/ (25/11/2026)
+- Misma ubicación, de noche, acercarse despacio, escaneo Waink de la sustancia: https://insider-gaming.com/gta-6-teenage-mutant-ninja-turtles-easter-egg/ (9/12/2026)
+
+### 44_ventas60
+- GameDiscoverCo: 58,5 M copias y ~5.000 M$ a finales de noviembre, 77 % PS5; no oficial; Take-Two (20/11): 32,5 M antes del lanzamiento y 3.790 M$ el primer día: https://www.player.one/gta-6-reportedly-nears-60-million-copies-sold-generates-5-billion-record-time-164744 (8/12/2026)
+- Alinea: ~60 M en 21 días (estimación, compartida el 10/12); GTA V tardó 869 días en llegar a 60 M según Alinea; GameDiscoverCo 58,5 M y 77 % PS5: https://www.gtaboom.com/gta-6-is-estimated-to-have-sold-60-million-copies-in-three-weeks-fe1a (10/12/2026)
+
+### 45_scarface
+- Solo, sin pareja; Sunlite Motel (edificio del callejón al oeste de Muscle Sands, junto al bar de Bobby Hurricane); 12:00-13:00 del juego; puerta con pomo de otro color; escalera trasera; tiroteo; policía; habitación abierta; Little Friend W-10, "your only opportunity"; revisar el baño; Albany Cereza Manana rojo en los muelles de Waxman Island con camisa hawaiana en la cajuela: https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references (8/12/2026)
+- Sunlite Motel en Ocean Beach, solo, entre mediodía y las 14:00, Little Friend W-10 en el suelo de la habitación: https://www.gtaboom.com/gta-6-scarface-easter-egg-little-friend-w10-be00 (27/11/2026). Por la diferencia de horas, el vídeo dice "hacia el mediodía".
+
+### 46_mario
+- Ruinas de ladrillo y piedra en el bosque del suroeste de Moreau (Lummox County, al norte de Vice City); bloque casi invisible arriba; saltar o disparar (al autor le funcionó disparar); gorras estilo Mario y Luigi para Jason y Lucía; descubierto por @xGarbett el 23/11: https://kotaku.com/gta-6-includes-a-mario-and-luigi-easter-egg-2000759536 (23/11/2026)
+- Gorras J y L para Jason y Lucía: https://www.player.one/gta-6-super-mario-easter-egg-guide-shows-how-unlock-free-j-l-hats-jason-lucia-164692
+- "Fábrica de papel": la ruina es la Lawton Co. Paper Mill según https://vicecity.fyi/gta-6-secrets-easter-eggs (consultado 12/12/2026).
+- Descartado: "Niko Bellic aparece en GTA 6" (spoiler grave de la historia) y el póster del hombre lobo de Mount Kalaga (una sola fuente).

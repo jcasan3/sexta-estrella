@@ -40,3 +40,15 @@
 ## Hipótesis lote 6-12 dic (v2.3)
 - Cambios: cierre en bucle que responde al gancho; CTA corto (~1,8 s, antes ~2,5 s); fondos "island" y "stage"; gráficos "keypad", "board" y "card"; secretos y guías como pregunta; 26-35 s.
 - Hipótesis: % visto medio del lote ≥ 55 % (v2 hasta ahora: 48 %) y los vídeos de secretos ≥ 45 % (antes 14-29 %); ≥ 4 vistas de media por vídeo a los 3 días y al menos 1 comentario. Comprobar el 12/12. Requisito: que el lote se publique.
+
+- **Resultado (12/12):** NO COMPROBADA por tercera vez: el lote 6-12 dic no se publicó (sin "sí"), ni los extras 38_parche3 y 39_goty_gana. Cero vídeos nuevos en la semana; el canal sumó +4 vistas (75 en total). Sin publicación no hay forma de medir ninguna hipótesis de estilo.
+
+## 2026-12-12: informe semanal 4 (ver data/reports/2026-12-12.md)
+- Tercera semana sin publicar. 23 vídeos hechos y parados. Último vídeo público: 1 dic.
+- Lo único que sigue sumando vistas a largo plazo es la pregunta de búsqueda (¿GTA Online 2...?, 15 vistas, 66 % visto).
+- Demanda nueva: descargar/instalar GTA 6 (+90 a +286 %, mucho en portugués) y configurar (+98 %). Como no hay versión de PC, el ángulo útil es avisar de las descargas falsas (malware confirmado por Huntress).
+- Créditos de vidIQ: la semana se queda en 0 (15 disponibles, 15 usados). Se renuevan el 16 dic.
+
+## Hipótesis lote 13-19 dic (v2.4)
+- Cambios: gancho de 7 palabras o menos (antes hasta 12-14); fondos "sewer", "motel" y "lab"; gráficos "toggle", "alert" y "cube"; dos temas de demanda creciente (descargas falsas de PC y ajustes).
+- Hipótesis: % visto medio del lote ≥ 55 % y los 4 secretos ≥ 45 %; los dos temas de búsqueda (PC y ajustes) superan las 10 vistas a los 7 días, el doble que la media del canal. Comprobar el 19/12. Requisito: que el lote se publique.
