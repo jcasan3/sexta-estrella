@@ -1,59 +1,116 @@
 {
- "batch": "2026-12-06",
+ "batch": "2026-12-13",
  "status": "borradores en vidIQ, pendientes del sí de Vic",
- "commit_videos": "53274accc1baf8070102602b637ed0670373a603",
+ "commit_videos": "05699089de7234f532782c263fc6f8f567039c17",
  "drafts": [
   {
-   "id": "31_bunker",
-   "postId": "e3ba6605-4562-4c96-972e-f5d8ef9cb8f4",
-   "revision": "e167e5af",
-   "uploadId": "1913725d-cdfb-4004-a984-7d9573494947",
-   "publishAt": "2026-12-07T01:00:00Z"
+   "id": "40_pc_estafa",
+   "postId": "54d77433-35b7-4df5-8b1f-46602bbb7b7c",
+   "revision": "4c3cd092",
+   "uploadId": "efc3c8e2-8ead-42b5-a82c-9975b65cc4e9",
+   "publishAt": "2026-12-14T01:00:00Z"
   },
   {
-   "id": "32_ovni",
-   "postId": "4f631839-3d64-401e-9045-35d621e662b8",
-   "revision": "0700dc77",
-   "uploadId": "45df6188-4a6b-443a-b901-889b1d641ea9",
-   "publishAt": "2026-12-08T01:00:00Z"
+   "id": "41_alien",
+   "postId": "58b98d49-09aa-46ad-ba2e-4418c46489cb",
+   "revision": "a0d5f000",
+   "uploadId": "1e15570f-f3cd-490f-901e-fec0c0486003",
+   "publishAt": "2026-12-15T01:00:00Z"
   },
   {
-   "id": "33_hyde",
-   "postId": "b9138e41-fd53-4e1f-bf9f-abca29d91a61",
-   "revision": "2c9afc47",
-   "uploadId": "e32038a7-a52c-4c48-b1f4-762f2e226707",
-   "publishAt": "2026-12-09T01:00:00Z"
+   "id": "42_ajustes",
+   "postId": "86228d5c-d7e4-458a-ac35-e2720c317536",
+   "revision": "e2576953",
+   "uploadId": "b5aa61ed-3df8-4c8d-9789-d78166cd9cc1",
+   "publishAt": "2026-12-16T01:00:00Z"
   },
   {
-   "id": "34_goty",
-   "postId": "76dea487-d2ee-43ea-806f-2434931ef886",
-   "revision": "46d2998f",
-   "uploadId": "3b5a6f0c-1084-485a-b482-b8ae3ff060f0",
-   "publishAt": "2026-12-10T01:00:00Z"
+   "id": "43_tortugas",
+   "postId": "4d50544d-29eb-4caa-ac06-8ecd92436810",
+   "revision": "378abe2a",
+   "uploadId": "f44bd8ec-f168-4273-9169-b3ed85cf2897",
+   "publishAt": "2026-12-17T01:00:00Z"
   },
   {
-   "id": "35_arbol",
-   "postId": "5a3c5fb9-55a4-4ff5-97df-f6ab55c47951",
-   "revision": "2b9cc7c6",
-   "uploadId": "d7925251-a8c8-4dbe-87aa-688d8c3af9d5",
-   "publishAt": "2026-12-11T01:00:00Z"
+   "id": "44_ventas60",
+   "postId": "f064c6c3-1daa-4ab1-9bce-9bb719afabec",
+   "revision": "daf36831",
+   "uploadId": "bf413aa8-af34-40be-bb0e-d4c2fad95735",
+   "publishAt": "2026-12-18T01:00:00Z"
   },
   {
-   "id": "36_musica",
-   "postId": "2fac45ef-602a-48b3-b489-37278a7c77f6",
-   "revision": "0284149a",
-   "uploadId": "a40646ea-dbb3-4a8a-a6fc-7af713b176cb",
-   "publishAt": "2026-12-12T01:00:00Z"
+   "id": "45_scarface",
+   "postId": "4ee2151f-a31c-4bb6-b171-dd1438c8b378",
+   "revision": "6623f6d4",
+   "uploadId": "f7f757e8-e720-4ffb-9b6e-a474dccf14d1",
+   "publishAt": "2026-12-19T01:00:00Z"
   },
   {
-   "id": "37_cartas",
-   "postId": "8b264a62-e9e9-4748-a326-44fd7f76c372",
-   "revision": "ff8a3c57",
-   "uploadId": "09a2780c-7d42-4c85-b138-a8287114b2e6",
-   "publishAt": "2026-12-13T01:00:00Z"
+   "id": "46_mario",
+   "postId": "665f43f7-1dd0-4bcf-b3c2-07e8ec16cfd7",
+   "revision": "34e07845",
+   "uploadId": "757fd609-d7ef-4246-b599-392dbe87b3e8",
+   "publishAt": "2026-12-20T01:00:00Z"
   }
  ],
  "not_published_previous": [
+  {
+   "batch": "2026-12-06",
+   "status": "borradores en vidIQ, pendientes del sí de Vic",
+   "commit_videos": "53274accc1baf8070102602b637ed0670373a603",
+   "drafts": [
+    {
+     "id": "31_bunker",
+     "postId": "e3ba6605-4562-4c96-972e-f5d8ef9cb8f4",
+     "revision": "e167e5af",
+     "uploadId": "1913725d-cdfb-4004-a984-7d9573494947",
+     "publishAt": "2026-12-07T01:00:00Z"
+    },
+    {
+     "id": "32_ovni",
+     "postId": "4f631839-3d64-401e-9045-35d621e662b8",
+     "revision": "0700dc77",
+     "uploadId": "45df6188-4a6b-443a-b901-889b1d641ea9",
+     "publishAt": "2026-12-08T01:00:00Z"
+    },
+    {
+     "id": "33_hyde",
+     "postId": "b9138e41-fd53-4e1f-bf9f-abca29d91a61",
+     "revision": "2c9afc47",
+     "uploadId": "e32038a7-a52c-4c48-b1f4-762f2e226707",
+     "publishAt": "2026-12-09T01:00:00Z"
+    },
+    {
+     "id": "34_goty",
+     "postId": "76dea487-d2ee-43ea-806f-2434931ef886",
+     "revision": "46d2998f",
+     "uploadId": "3b5a6f0c-1084-485a-b482-b8ae3ff060f0",
+     "publishAt": "2026-12-10T01:00:00Z"
+    },
+    {
+     "id": "35_arbol",
+     "postId": "5a3c5fb9-55a4-4ff5-97df-f6ab55c47951",
+     "revision": "2b9cc7c6",
+     "uploadId": "d7925251-a8c8-4dbe-87aa-688d8c3af9d5",
+     "publishAt": "2026-12-11T01:00:00Z"
+    },
+    {
+     "id": "36_musica",
+     "postId": "2fac45ef-602a-48b3-b489-37278a7c77f6",
+     "revision": "0284149a",
+     "uploadId": "a40646ea-dbb3-4a8a-a6fc-7af713b176cb",
+     "publishAt": "2026-12-12T01:00:00Z"
+    },
+    {
+     "id": "37_cartas",
+     "postId": "8b264a62-e9e9-4748-a326-44fd7f76c372",
+     "revision": "ff8a3c57",
+     "uploadId": "09a2780c-7d42-4c85-b138-a8287114b2e6",
+     "publishAt": "2026-12-13T01:00:00Z"
+    }
+   ],
+   "note": "Lote 6-12 dic: nunca aprobado; borradores en vidIQ con fechas ya pasadas."
+  },
   {
    "batch": "2026-11-29",
    "status": "borradores en vidIQ, pendientes del sí de Vic",
