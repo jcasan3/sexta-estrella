@@ -108,17 +108,27 @@ def tts():
     return Kokoro(f"{KOK}/kokoro-v1.0.onnx", f"{KOK}/voices-v1.0.bin")
 
 def main(ids=None):
-    k = tts(); os.makedirs(f"{ROOT}/build", exist_ok=True)
+    # Voz premium (vidIQ): SE_TIMINGS apunta a un JSON {id: [duración en s de cada frase]} sacado de los
+    # startSeconds de vidiq_voiceover_generate. Entonces no se genera voz aquí: el WAV lleva solo música y
+    # efectos, y la voz se añade después con vidiq_compose (keepNativeAudio true + voiceover).
+    timings = json.load(open(os.environ["SE_TIMINGS"])) if os.environ.get("SE_TIMINGS") else {}
+    k = None; os.makedirs(f"{ROOT}/build", exist_ok=True)
     for vi, v in enumerate(VIDEOS2):
         if ids and v["id"] not in ids: continue
         parts, frames, fxlist = [], [], []
-        for b in v["beats"]:
-            a, sr = k.create(spoken(b["say"]), voice=VOICE, speed=SPEED, lang="es")
-            x = trim(resample(np.asarray(a, np.float32), sr))
-            x = np.concatenate([np.zeros(int(LEAD * SR), np.float32), x, np.zeros(int(TAIL * SR), np.float32)])
-            fr = int(np.ceil(len(x) / SR * FPS)); x = np.pad(x, (0, fr * SR // FPS - len(x)))
+        ext = timings.get(v["id"])
+        if ext and len(ext) != len(v["beats"]): raise ValueError(f"{v['id']}: {len(ext)} tiempos para {len(v['beats'])} frases")
+        for bi, b in enumerate(v["beats"]):
+            if ext:
+                fr = int(np.ceil(ext[bi] * FPS)); x = np.zeros(fr * SR // FPS, np.float32)
+            else:
+                if k is None: k = tts()
+                a, sr = k.create(spoken(b["say"]), voice=VOICE, speed=SPEED, lang="es")
+                x = trim(resample(np.asarray(a, np.float32), sr))
+                x = np.concatenate([np.zeros(int(LEAD * SR), np.float32), x, np.zeros(int(TAIL * SR), np.float32)])
+                fr = int(np.ceil(len(x) / SR * FPS)); x = np.pad(x, (0, fr * SR // FPS - len(x)))
             parts.append(x); frames.append(fr)
-        voice = np.concatenate(parts); voice = voice / max(1e-6, np.abs(voice).max()) * 0.92
+        voice = np.concatenate(parts); voice = voice / max(1e-6, np.abs(voice).max()) * 0.92 if not ext else voice
         L = len(voice); fx = np.zeros(L + SR, np.float32); pos = 0
         for i, (b, fr) in enumerate(zip(v["beats"], frames)):
             if i > 0:
@@ -129,7 +139,7 @@ def main(ids=None):
         # ducking de la música bajo la voz
         mus = np.pad(music(L / SR, vi), (0, SR))[:L]
         e = np.abs(voice); e = np.convolve(e, np.ones(2048) / 2048, mode="same"); duck = 1 - 0.6 * np.clip(e / 0.08, 0, 1)
-        mix = voice + 0.5 * mus * duck + 0.55 * fx[:L]
+        mix = voice + (0.5 * mus * duck if not ext else 0.28 * mus) + 0.55 * fx[:L]
         mix = np.tanh(mix * 1.2) / np.tanh(1.2) * 0.96
         with wave.open(f"{ROOT}/build/{v['id']}.wav", "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())

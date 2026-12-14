@@ -32,3 +32,10 @@ El plan da 150 al mes. Presupuesto: unos 25 por semana (búsquedas a 5 cada una)
 
 ## Vídeo extra por noticia (comprobación diaria)
 Cada día se revisan las noticias de GTA 6 (solo búsqueda web, sin gastar créditos de vidIQ). Si hay algo gordo (parche importante, récord de ventas, anuncio de Rockstar sobre Online o PC, secreto viral), se hace un vídeo extra y se programa para ese mismo día a las 19:00 de México, con el "sí" del dueño. Máximo un extra al día. Si no hay nada relevante, no se hace nada y no se avisa. Antes de elegir el tema, revisar data/published.json para no repetirlo.
+
+## Voz premium de vidIQ (desde el 14 dic 2026, elegida por Vic)
+- Voz: Francisco (voiceId EK54is7sa3aPFLD9BwCC, latinoamericano, masculino). Vic puede pedir otra.
+- Coste: 28 créditos por cada 1.000 caracteres o fracción, por llamada, así que se hace UNA llamada a `vidiq_voiceover_generate` con `scriptLines` = todas las frases de todos los vídeos del lote, en orden. Montar cada vídeo con `vidiq_compose` cuesta 1 crédito por cada 4 s (unos 8 por Short).
+- Flujo: 1) voiceover con scriptLines y anotar `startSeconds` de cada línea; 2) escribir un JSON {id: [duración de cada frase]} (diferencia entre startSeconds consecutivos) y ejecutar `SE_TIMINGS=ese.json python3 src/audio2.py <ids>` (genera solo música y efectos) y `python3 src/render2.py render <ids>`; 3) subir el MP4 al repo e importarlo con `vidiq_video_upload`; 4) `vidiq_compose` vertical con una escena de vídeo (`keepNativeAudio: true`) y `voiceover.audioUrl` = mcpJobId del voiceover, con `trimStartSeconds` = inicio de la primera frase del vídeo y `durationSeconds` = su duración; 5) el `videoUrl` resultante va al borrador.
+- Presupuesto: con el plan gratuito (150 créditos/mes) solo alcanza para unos 7 Shorts al mes con voz premium. Si no hay créditos suficientes para el lote entero, usar voz premium en los 2-3 con más potencial y Kokoro en el resto, y avisar a Vic.
+- Límite del plan gratuito de vidIQ: 3 subidas a YouTube al día. Un lote de 7 se publica en 3 días (3+3+1).
