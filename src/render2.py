@@ -294,6 +294,44 @@ class Scenes:
         td.rectangle([10, 0, 350, 70], fill=(50, 60, 80, 255)); td.rectangle([10, 920, 350, 1000], fill=(50, 60, 80, 255))
         return dict(bg=bg, tube=glow(tube, 30, 1.2))
 
+    def mk_farm(self):
+        """Granja al atardecer (ilustración original): campo arado, granero rojo, silo y tractor."""
+        sky = grad(H, [(0, (30, 8, 60)), (0.35, (200, 60, 110)), (0.55, (255, 150, 80)), (0.62, (255, 200, 120)), (1, (255, 200, 120))], EXT)
+        sun = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); ImageDraw.Draw(sun).ellipse([EXT / 2 - 200, 900, EXT / 2 + 200, 1300], fill=(255, 210, 120, 230))
+        sky.alpha_composite(glow(sun, 50, 1.0))
+        hills = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); d = ImageDraw.Draw(hills)
+        d.polygon([(0, 1120)] + [(x, 1120 - 60 * math.sin(x / 260) - 30 * math.sin(x / 90)) for x in range(0, EXT + 20, 20)] + [(EXT, H), (0, H)], fill=(60, 30, 50, 255))
+        bx = 900; d.polygon([(bx, 1100), (bx + 170, 980), (bx + 340, 1100)], fill=(120, 20, 30, 255)); d.rectangle([bx + 10, 1100, bx + 330, 1300], fill=(170, 30, 40, 255))
+        d.rectangle([bx + 120, 1170, bx + 220, 1300], fill=(70, 10, 20, 255)); d.line([(bx + 120, 1170), (bx + 220, 1300)], fill=(240, 230, 220, 255), width=6); d.line([(bx + 220, 1170), (bx + 120, 1300)], fill=(240, 230, 220, 255), width=6)
+        d.rounded_rectangle([bx + 360, 940, bx + 450, 1300], radius=40, fill=(150, 150, 170, 255)); d.ellipse([bx + 360, 900, bx + 450, 980], fill=(170, 170, 190, 255))
+        field = Image.new("RGBA", (EXT, H - 1260), (0, 0, 0, 0)); fd = ImageDraw.Draw(field)
+        fd.rectangle([0, 0, EXT, H], fill=(90, 50, 30, 255))
+        for k in range(-30, 31): fd.line([(EXT / 2 + k * 20, 0), (EXT / 2 + k * 160, H - 1260)], fill=(60, 30, 18, 255), width=6)
+        tr = Image.new("RGBA", (520, 330), (0, 0, 0, 0)); td = ImageDraw.Draw(tr)
+        td.rectangle([150, 60, 330, 200], fill=(40, 140, 60, 255)); td.rectangle([170, 80, 310, 150], fill=(150, 220, 255, 200))
+        td.rectangle([60, 150, 400, 240], fill=(40, 140, 60, 255)); td.rectangle([380, 110, 400, 150], fill=(30, 30, 30, 255))
+        td.ellipse([60, 170, 220, 330], fill=(25, 20, 20, 255)); td.ellipse([105, 215, 175, 285], fill=(240, 200, 60, 255))
+        td.ellipse([320, 220, 420, 320], fill=(25, 20, 20, 255)); td.ellipse([350, 250, 390, 290], fill=(240, 200, 60, 255))
+        td.rectangle([0, 160, 60, 260], fill=(110, 70, 40, 255)); td.rectangle([0, 150, 60, 165], fill=(70, 40, 20, 255))
+        return dict(sky=sky, hills=hills, field=field, tractor=tr)
+
+    def mk_dock(self):
+        """Muelle de Key Lento al anochecer (ilustración original): casa con palmera, embarcadero y velero."""
+        sky = grad(H, [(0, (10, 6, 40)), (0.4, (60, 20, 100)), (0.56, (255, 110, 130)), (0.6, (255, 170, 120)), (1, (255, 170, 120))], EXT)
+        house = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); d = ImageDraw.Draw(house)
+        d.rectangle([60, 860, 560, 1150], fill=(30, 14, 50, 255)); d.polygon([(30, 870), (310, 720), (590, 870)], fill=(22, 10, 38, 255))
+        for wx in (110, 250, 400): d.rectangle([wx, 930, wx + 90, 1020], fill=(255, 200, 110, 230))
+        house.alpha_composite(palm(900, 0.4, (14, 6, 26, 255)), (420, 420))
+        water = grad(H - 1150, [(0, (90, 40, 120)), (0.5, (30, 50, 110)), (1, (8, 12, 40))], EXT)
+        pier = Image.new("RGBA", (W, H), (0, 0, 0, 0)); pd = ImageDraw.Draw(pier)
+        pd.polygon([(0, 1500), (W, 1380), (W, 1440), (0, 1580)], fill=(90, 55, 35, 255))
+        for k in range(9): x = 40 + k * 125; pd.rectangle([x, 1480 - k * 13, x + 22, 1700 - k * 13], fill=(60, 35, 22, 255))
+        boat = Image.new("RGBA", (760, 900), (0, 0, 0, 0)); bd = ImageDraw.Draw(boat)
+        bd.polygon([(40, 640), (720, 640), (640, 780), (110, 780)], fill=(245, 245, 250, 255)); bd.polygon([(60, 680), (700, 680), (690, 700), (68, 700)], fill=(40, 110, 220, 255))
+        bd.rectangle([260, 560, 480, 640], fill=(230, 230, 240, 255)); bd.rectangle([280, 580, 460, 615], fill=(60, 160, 220, 255))
+        bd.rectangle([372, 40, 384, 640], fill=(220, 220, 230, 255)); bd.polygon([(390, 60), (390, 540), (680, 540)], fill=(250, 245, 235, 235)); bd.polygon([(366, 100), (366, 540), (120, 540)], fill=(240, 235, 225, 210))
+        return dict(sky=sky, house=house, water=water, pier=pier, boat=boat)
+
 SC = Scenes()
 
 def background(scene, t, beat_t, pin_state=None):
@@ -451,6 +489,25 @@ def background(scene, t, beat_t, pin_state=None):
         for k in range(16):
             x = W // 2 - 110 + (k * 53) % 220 + 10 * math.sin(t * 3 + k); y = 1420 - ((t * 220 + k * 67) % 780) + bob
             r_ = 6 + k % 4 * 3; d.ellipse([x - r_, y - r_, x + r_, y + r_], outline=(220, 255, 230, 200), width=3)
+        return fr
+    if scene == "farm":
+        c = SC.get("farm"); ox = int(200 + 90 * math.sin(t * 0.22))
+        fr = c["sky"].crop((ox // 3, 0, ox // 3 + W, H)).copy(); fr.alpha_composite(c["hills"].crop((ox // 2, 0, ox // 2 + W, H)))
+        fr.alpha_composite(c["field"].crop((ox, 0, ox + W, c["field"].height)), (0, 1260))
+        tx = int((t * 140) % (W + 700)) - 560; bob = int(3 * math.sin(t * 14)); fr.alpha_composite(c["tractor"], (tx, 1330 + bob)); d = ImageDraw.Draw(fr)
+        for k in range(26):  # chorro de estiércol del esparcidor
+            q = ((t * 2.2 + k / 26) % 1); x = tx + 20 - 420 * q; y = 1420 - 260 * q + 520 * q * q + 30 * math.sin(k * 1.7)
+            r_ = 8 + 10 * q; d.ellipse([x - r_, y - r_, x + r_, y + r_], fill=(110, 70, 35, int(230 * (1 - q))))
+        return fr
+    if scene == "dock":
+        c = SC.get("dock"); ox = int(200 + 80 * math.sin(t * 0.2))
+        fr = c["sky"].crop((ox // 3, 0, ox // 3 + W, H)).copy(); fr.alpha_composite(c["house"].crop((ox // 2, 0, ox // 2 + W, H)))
+        fr.alpha_composite(c["water"].crop((ox, 0, ox + W, c["water"].height)), (0, 1150)); d = ImageDraw.Draw(fr)
+        for k in range(20):
+            y = 1170 + k * 36 + (t * 25 % 36); xs = (k * 181 + t * (20 + k * 4)) % (W + 200) - 100
+            d.line([(xs, y), (xs + 70 + k * 9, y)], fill=(255, 190, 200, 80), width=3)
+        bob = int(10 * math.sin(t * 1.6)); fr.alpha_composite(c["boat"].rotate(2.5 * math.sin(t * 1.3), resample=Image.BICUBIC), (W // 2 - 300, 560 + bob))
+        fr.alpha_composite(c["pier"])
         return fr
     raise ValueError(scene)
 
@@ -721,6 +778,15 @@ class Beat:
                 caps.append(cp)
             c["caps"] = caps; c["title"] = big_text_lines(b["text"], 120, max_lines=2) if b.get("text") else []
             if b.get("sub"): c["sub"] = simple(b["sub"], 52, WHITE, "black", stroke=5, max_w=960)
+        elif fx == "achv":
+            tb = Image.new("RGBA", (960, 230), (0, 0, 0, 0)); d = ImageDraw.Draw(tb)
+            d.rounded_rectangle([0, 0, 960, 230], radius=115, fill=(28, 28, 34, 245), outline=GREEN + (255,), width=8)
+            d.ellipse([22, 22, 208, 208], fill=GREEN + (255,)); d.polygon([(70, 70), (160, 70), (150, 120), (115, 140), (80, 120)], fill=WHITE + (255,))
+            d.rectangle([108, 138, 122, 170], fill=WHITE + (255,)); d.rectangle([85, 168, 145, 182], fill=WHITE + (255,))
+            d.text((240, 30), b.get("head", "LOGRO DESBLOQUEADO"), font=F(46, "black"), fill=GREEN)
+            f = F(64); d.text((240, 96), b["text"], font=f, fill=WHITE)
+            c["toast"] = glow(tb, 26, 1.0); c["label"] = label(b["label"], RED) if b.get("label") else None
+            if b.get("sub"): c["sub"] = simple(b["sub"], 52, WHITE, "black", stroke=5, max_w=960)
         elif fx == "cta":
             c["name"] = simple(CHANNEL, 140, WHITE); c["handle"] = simple(HANDLE, 64, CYAN, "black", stroke=5)
             c["btn"] = label("SÍGUEME", RED); c["btn"] = c["btn"].resize((c["btn"].width * 2, c["btn"].height * 2), Image.LANCZOS)
@@ -908,6 +974,11 @@ class Beat:
                     p = ease(min(1, k / 0.6)); x = W / 2 + (-210 if j == 0 else 210) * p; yy = 760 - 200 * math.sin(math.pi * min(1, k / 0.6)) + 120 * p
                     paste(fr, cp, x, yy, 0.6 + 0.6 * p, 1, rot=int((1 - p) * (40 if j else -40)))
             if "sub" in c: paste(fr, c["sub"], W / 2, 1230, 1, slam(t, 0.3, 0.3)[1])
+        elif fx == "achv":
+            e = ease(min(1, t / 0.45)); y = lerp(-200, 640, e); paste(fr, c["toast"], W / 2, y, 1, 1)
+            if c["label"] is not None and t > 0.5:
+                s_, a_ = slam(t, 0.5); paste(fr, c["label"], W / 2, 900, s_ * 1.4, a_)
+            if "sub" in c: paste(fr, c["sub"], W / 2, 1100, 1, slam(t, 0.7, 0.3)[1])
         elif fx == "cta":
             s, a = slam(t, 0.0, 0.3); paste(fr, c["star"], W / 2, 430, s, a, rot=int(10 * math.sin(t * 2.5)))
             s, a = slam(t, 0.15); paste(fr, c["name"], W / 2, 700, s, a); paste(fr, c["handle"], W / 2, 820, 1, slam(t, 0.25)[1])
@@ -943,7 +1014,7 @@ class Video:
         fr = background(bt.b["scene"], T, t, bt.pin_state)
         fr.alpha_composite(vignette())
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        bt.fg(layer, t + ((0.6 if bt.b["fx"] not in ("counter", "bars", "gauge", "keypad", "card", "toggle", "alert", "cube") else 0.35) if bi == 0 else 0)); bt.caption(layer, max(t, 0.07) if bi == 0 else t)
+        bt.fg(layer, t + ((0.6 if bt.b["fx"] not in ("counter", "bars", "gauge", "keypad", "card", "toggle", "alert", "cube", "achv") else 0.35) if bi == 0 else 0)); bt.caption(layer, max(t, 0.07) if bi == 0 else t)
         dx = dy = 0
         if bt.shake_t is not None and t < 0.35:
             k = (1 - t / 0.35) * 18; dx, dy = int(rng.uniform(-k, k)), int(rng.uniform(-k, k))

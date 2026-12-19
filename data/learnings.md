@@ -52,3 +52,16 @@
 ## Hipótesis lote 13-19 dic (v2.4)
 - Cambios: gancho de 7 palabras o menos (antes hasta 12-14); fondos "sewer", "motel" y "lab"; gráficos "toggle", "alert" y "cube"; dos temas de demanda creciente (descargas falsas de PC y ajustes).
 - Hipótesis: % visto medio del lote ≥ 55 % y los 4 secretos ≥ 45 %; los dos temas de búsqueda (PC y ajustes) superan las 10 vistas a los 7 días, el doble que la media del canal. Comprobar el 19/12. Requisito: que el lote se publique.
+
+- **Resultado (19/12):** PARCIAL. El lote v2.4 sí se publicó (Vic aprobó 14 vídeos el 14/12; 5 públicos y 9 programados hasta el 27/12). Retención: sin datos aún (Analytics va con 2 días de retraso). Búsqueda: "¿GTA 6 se ve borroso?" lleva 5 vistas en 1 día (en camino de superar 10); "¿GTA 6 para PC gratis?" solo 3 en 4 días y 0 % visto con 2 vistas. Comprobar los secretos el 26/12.
+
+## 2026-12-19: informe semanal 5 (ver data/reports/2026-12-19.md)
+- Con publicación diaria el canal sube +9 vistas/semana (antes +4). Aún muy bajo.
+- Las noticias publicadas 5-6 días tarde (GOTY, tercer parche) tienen 0 vistas: una noticia vieja no tira. Las noticias, el mismo día o no hacerlas.
+- El tema de búsqueda "configurar" arranca mejor que el resto (5 vistas el primer día).
+- Demanda: instalar/descargar en PC sigue creciendo (+199 % a +273 %) y aparece "cómo instalar GTA 6 VODKA" (port no oficial).
+- Coste real de la voz premium: 28 créditos por llamada de hasta ~2.000 caracteres (2 llamadas = 56 para 7 vídeos). Máximo 50 líneas por llamada.
+
+## Hipótesis lote 28 dic - 3 ene (v2.5)
+- Cambios: voz premium de vidIQ (Francisco) en los 7 vídeos; fondos nuevos "farm" y "dock"; gráfico "achv"; 3 vídeos sin "Sígueme" final (48, 51, 52) frente a 4 con él.
+- Hipótesis: con voz premium, % visto medio del lote ≥ 10 puntos por encima del lote v2.4 (Kokoro) medido a los 7 días; los vídeos sin CTA final retienen ≥ 5 puntos más que los que lo llevan. Comprobar el 9/1 (todo el lote tendrá 7 días el 10/1).

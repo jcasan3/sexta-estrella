@@ -1,211 +1,227 @@
 {
-  "channel": {
-    "id": "UC0DbF4dRYCmkdu-4p8xmp3w",
-    "handle": "@laasextaestrella"
+ "channel": {
+  "id": "UC0DbF4dRYCmkdu-4p8xmp3w",
+  "handle": "@laasextaestrella"
+ },
+ "videos": [
+  {
+   "id": "01_hora",
+   "yt": "Jpfmx0yOnc4",
+   "published": "2026-11-16",
+   "via": "manual",
+   "style": "v1"
   },
-  "videos": [
-    {
-      "id": "01_hora",
-      "yt": "Jpfmx0yOnc4",
-      "published": "2026-11-16",
-      "via": "manual",
-      "style": "v1"
-    },
-    {
-      "id": "02_pc",
-      "yt": "hf7p_X1hMNA",
-      "published": "2026-11-16",
-      "via": "manual",
-      "style": "v1"
-    },
-    {
-      "id": "03_ediciones",
-      "yt": "YY01n3KYkT4",
-      "published": "2026-11-16",
-      "via": "manual",
-      "style": "v1"
-    },
-    {
-      "id": "04_peso",
-      "yt": "XfDFmTGa-go",
-      "published": "2026-11-16",
-      "via": "vidIQ",
-      "style": "v1"
-    },
-    {
-      "id": "10_analisis",
-      "yt": "3oIZOCbKl_g",
-      "published": "2026-11-17T01:00Z",
-      "via": "vidIQ",
-      "style": "v1"
-    },
-    {
-      "id": "05_online_v2",
-      "yt": "0GYGDwXIdLs",
-      "published": "2026-11-18T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "replaced": "versión v1 Cn1YLYQoV3o pasada a privado"
-    },
-    {
-      "id": "08_plataformas_v2",
-      "yt": "XKVwL5oOnk4",
-      "published": "2026-11-19T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "replaced": "versión v1 iADCTxg8Nc8 pasada a privado"
-    },
-    {
-      "id": "09_novedades_v2",
-      "yt": "X522pBqZwDw",
-      "published": "2026-11-20T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "replaced": "versión v1 He6cxbepWxo pasada a privado"
-    },
-    {
-      "id": "06_mapa_v2",
-      "yt": "PIRojtoyjbk",
-      "published": "2026-11-21T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "replaced": "versión v1 tAdFZ81Ykqo pasada a privado"
-    },
-    {
-      "id": "07_personajes_v2",
-      "yt": "jFNzMzmk-Og",
-      "published": "2026-11-22T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "replaced": "versión v1 efCkU5B4oYE pasada a privado"
-    },
-    {
-      "id": "11_metacritic99",
-      "yt": "wnPuuotffJU",
-      "published": "2026-11-18T11:52Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "extra": "noticia: 99 en Metacritic",
-      "note": "adelantado a público al momento (5 créditos)"
-    },
-    {
-      "id": "12_huevo_pascua",
-      "yt": "6G9i-AVHLv0",
-      "published": "2026-11-21T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "extra": "noticia: huevo de Pascua literal viral (@xGarbett)",
-      "note": "programado 19:00 CDMX, mismo horario que 06_mapa_v2"
-    },
-    {
-      "id": "22_portal",
-      "yt": "YMyzVGPxeDc",
-      "published": "2026-11-26T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "extra": "noticia: portal secreto al Vice City de 2002 (Memeio, viral)",
-      "note": "programado 19:00 CDMX; el 25/11 aún no era público (privado hasta la hora), mismo horario que 15_radio si se aprueba"
-    },
-    {
-      "id": "30_parche2",
-      "yt": "sgC46Am-Eq4",
-      "published": "2026-12-01T01:00Z",
-      "via": "vidIQ",
-      "style": "v2",
-      "extra": "noticia: segundo parche de GTA 6, 1.003.000 / TU 930.087.001 (30/11)",
-      "note": "programado 19:00 CDMX; aprobado por Vic el 30/11"
-    },
-    {
-      "id": "40_pc_estafa",
-      "yt": "yqWV8mkpJ6Q",
-      "published": "2026-12-15T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "39_goty_gana",
-      "yt": "p1s7GsDbxQk",
-      "published": "2026-12-16T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "38_parche3",
-      "yt": "n8rer29rF8w",
-      "published": "2026-12-17T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "42_ajustes",
-      "yt": "-5kFfdvpmOI",
-      "published": "2026-12-18T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "41_alien",
-      "yt": "z-0NyKbS0ok",
-      "published": "2026-12-19T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "45_scarface",
-      "yt": "g8FsFM1haTY",
-      "published": "2026-12-20T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "43_tortugas",
-      "yt": "s46x6AQskyE",
-      "published": "2026-12-21T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "46_mario",
-      "yt": "4AA4en5Nhg8",
-      "published": "2026-12-22T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "44_ventas60",
-      "yt": "Pzkp0aEMftA",
-      "published": "2026-12-23T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.4"
-    },
-    {
-      "id": "31_bunker",
-      "yt": "W4hBIJzc5Z0",
-      "published": "2026-12-24T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.3"
-    },
-    {
-      "id": "33_hyde",
-      "yt": "C1rOkU7tnFA",
-      "published": "2026-12-25T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.3"
-    },
-    {
-      "id": "35_arbol",
-      "yt": "gCrokBmkbQA",
-      "published": "2026-12-26T01:00Z",
-      "via": "vidIQ",
-      "style": "v2.3"
-    }
-  ],
-  "topic_ideas_from_vidiq_2026-11-16": [
-    "cómo jugar GTA 6 en PC (o sin consola)",
-    "cómo descargar GTA 6 en PS5",
-    "qué consola comprar para GTA 6",
-    "jugar antes con cuenta de Nueva Zelanda (explicar riesgos)",
-    "por qué los coches de GTA 6 parecen lentos",
-    "hacer stream de GTA 6 desde PS5 sin capturadora"
-  ]
+  {
+   "id": "02_pc",
+   "yt": "hf7p_X1hMNA",
+   "published": "2026-11-16",
+   "via": "manual",
+   "style": "v1"
+  },
+  {
+   "id": "03_ediciones",
+   "yt": "YY01n3KYkT4",
+   "published": "2026-11-16",
+   "via": "manual",
+   "style": "v1"
+  },
+  {
+   "id": "04_peso",
+   "yt": "XfDFmTGa-go",
+   "published": "2026-11-16",
+   "via": "vidIQ",
+   "style": "v1"
+  },
+  {
+   "id": "10_analisis",
+   "yt": "3oIZOCbKl_g",
+   "published": "2026-11-17T01:00Z",
+   "via": "vidIQ",
+   "style": "v1"
+  },
+  {
+   "id": "05_online_v2",
+   "yt": "0GYGDwXIdLs",
+   "published": "2026-11-18T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "replaced": "versión v1 Cn1YLYQoV3o pasada a privado"
+  },
+  {
+   "id": "08_plataformas_v2",
+   "yt": "XKVwL5oOnk4",
+   "published": "2026-11-19T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "replaced": "versión v1 iADCTxg8Nc8 pasada a privado"
+  },
+  {
+   "id": "09_novedades_v2",
+   "yt": "X522pBqZwDw",
+   "published": "2026-11-20T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "replaced": "versión v1 He6cxbepWxo pasada a privado"
+  },
+  {
+   "id": "06_mapa_v2",
+   "yt": "PIRojtoyjbk",
+   "published": "2026-11-21T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "replaced": "versión v1 tAdFZ81Ykqo pasada a privado"
+  },
+  {
+   "id": "07_personajes_v2",
+   "yt": "jFNzMzmk-Og",
+   "published": "2026-11-22T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "replaced": "versión v1 efCkU5B4oYE pasada a privado"
+  },
+  {
+   "id": "11_metacritic99",
+   "yt": "wnPuuotffJU",
+   "published": "2026-11-18T11:52Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "extra": "noticia: 99 en Metacritic",
+   "note": "adelantado a público al momento (5 créditos)"
+  },
+  {
+   "id": "12_huevo_pascua",
+   "yt": "6G9i-AVHLv0",
+   "published": "2026-11-21T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "extra": "noticia: huevo de Pascua literal viral (@xGarbett)",
+   "note": "programado 19:00 CDMX, mismo horario que 06_mapa_v2"
+  },
+  {
+   "id": "22_portal",
+   "yt": "YMyzVGPxeDc",
+   "published": "2026-11-26T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "extra": "noticia: portal secreto al Vice City de 2002 (Memeio, viral)",
+   "note": "programado 19:00 CDMX; el 25/11 aún no era público (privado hasta la hora), mismo horario que 15_radio si se aprueba"
+  },
+  {
+   "id": "30_parche2",
+   "yt": "sgC46Am-Eq4",
+   "published": "2026-12-01T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "extra": "noticia: segundo parche de GTA 6, 1.003.000 / TU 930.087.001 (30/11)",
+   "note": "programado 19:00 CDMX; aprobado por Vic el 30/11"
+  },
+  {
+   "id": "40_pc_estafa",
+   "yt": "yqWV8mkpJ6Q",
+   "published": "2026-12-15T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "39_goty_gana",
+   "yt": "p1s7GsDbxQk",
+   "published": "2026-12-16T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "38_parche3",
+   "yt": "n8rer29rF8w",
+   "published": "2026-12-17T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "42_ajustes",
+   "yt": "-5kFfdvpmOI",
+   "published": "2026-12-18T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "41_alien",
+   "yt": "z-0NyKbS0ok",
+   "published": "2026-12-19T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "45_scarface",
+   "yt": "g8FsFM1haTY",
+   "published": "2026-12-20T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "43_tortugas",
+   "yt": "s46x6AQskyE",
+   "published": "2026-12-21T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "46_mario",
+   "yt": "4AA4en5Nhg8",
+   "published": "2026-12-22T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "44_ventas60",
+   "yt": "Pzkp0aEMftA",
+   "published": "2026-12-23T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.4"
+  },
+  {
+   "id": "31_bunker",
+   "yt": "W4hBIJzc5Z0",
+   "published": "2026-12-24T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.3"
+  },
+  {
+   "id": "33_hyde",
+   "yt": "C1rOkU7tnFA",
+   "published": "2026-12-25T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.3"
+  },
+  {
+   "id": "35_arbol",
+   "yt": "gCrokBmkbQA",
+   "published": "2026-12-26T01:00Z",
+   "via": "vidIQ",
+   "style": "v2.3"
+  },
+  {
+   "id": "25_consejos",
+   "yt": "G1jzIhtck6s",
+   "published": "2026-12-27T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "note": "programado; subido el 18/12 (tanda 5)"
+  },
+  {
+   "id": "14_dinero",
+   "yt": "r4WCGtSpLis",
+   "published": "2026-12-28T01:00Z",
+   "via": "vidIQ",
+   "style": "v2",
+   "note": "programado; subido el 18/12 (tanda 5)"
+  }
+ ],
+ "topic_ideas_from_vidiq_2026-11-16": [
+  "cómo jugar GTA 6 en PC (o sin consola)",
+  "cómo descargar GTA 6 en PS5",
+  "qué consola comprar para GTA 6",
+  "jugar antes con cuenta de Nueva Zelanda (explicar riesgos)",
+  "por qué los coches de GTA 6 parecen lentos",
+  "hacer stream de GTA 6 desde PS5 sin capturadora"
+ ]
 }

@@ -173,3 +173,40 @@
 - Gorras J y L para Jason y Lucía: https://www.player.one/gta-6-super-mario-easter-egg-guide-shows-how-unlock-free-j-l-hats-jason-lucia-164692
 - "Fábrica de papel": la ruina es la Lawton Co. Paper Mill según https://vicecity.fyi/gta-6-secrets-easter-eggs (consultado 12/12/2026).
 - Descartado: "Niko Bellic aparece en GTA 6" (spoiler grave de la historia) y el póster del hombre lobo de Mount Kalaga (una sola fuente).
+
+## Lote 28 dic - 3 ene (consultado 19/12/2026)
+
+### 47_estiercol
+- Tractor con esparcidor de estiércol por un encuentro con un granjero borracho (desde el capítulo 2) en la carretera entre el Starlet Motel y Frogswater; estacionar con el rociador hacia la puerta y elegir "Manure Spray" en la rueda de armas; clientes y guardias huyen; los guardias a veces se quedan o vuelven; descubierto por u/The_Struggling_Soul: https://www.notebookcheck.net/GTA-6-Clever-manure-trick-makes-jewelry-store-robbery-easier.1478344.0.html (14/12/2026)
+- Popularizado por Millzaa en X (13/12, ~5 M de vistas); encuentro al este del Starlet Motel desde el capítulo 2; tractores y esparcidores en granjas al norte de Belville; el juego "seemingly doesn't consider spraying manure a crime" (sin nivel de búsqueda); alarmas y guardias del fondo siguen siendo un riesgo: https://www.dexerto.com/gta/gta-6-players-are-using-overpowered-poop-to-pull-off-perfect-heists-without-cops-showing-up-3437083 (15/12/2026)
+
+### 48_xbox_logro
+- Logro con grosería (censurado "T***s Ass Drug Money") al terminar el capítulo 2; se comparte automáticamente, otros lo denuncian; suspensiones de comunicación de dos días; Xbox: "Some XBOX accounts were incorrectly suspended by our systems… We've since issued a fix": https://www.tweaktown.com/news/115273/xbox-admits-it-banned-players-by-accident-for-unlocking-crudely-named-gta-6-achievement/index.html (14/12/2026)
+- Nuevos casos desde el 15/12 pese al arreglo; bloquea mensajes, multijugador y subir capturas; cómo evitarlo: Preferencias > Fuente de actividad > desmarcar compartir logros automáticamente, y Capturar y compartir > "No subir"; revisar enforcement.xbox.com: https://www.gtaboom.com/gta-6-achievement-suspensions-are-back-on-xbox-after-the-fix-2ef6 (17/12/2026)
+
+### 49_barco_michael
+- Velero Marquis de Michael en el patio de la casa de Jason en Key Lento; el GPS muestra Los Santos; Jimmy lo vende en "Father/Son" de GTA 5; Ned Luke en X: "I'm coming Jason… for my boat": https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/ (21/11/2026)
+- Capítulo 1, patio de la casa inicial de Jason en Key Lento; velero Marquis; "GPS still displays a map of Los Santos" (costa sur y puerto): https://www.theclick.gg/gta-6-michaels-boat-location/ (9/12/2026)
+
+### 50_maquillaje
+- El maquillaje de Lucía no es resistente al agua: se corre con la lluvia y al sumergirse del todo: https://www.gamepro.de/artikel/gta-6-grafik-detail-lucias-gesicht-regnet,3465001.html (14/12/2026)
+- Si no se renueva, se mancha (rímel y labial); se aplica en salones de belleza, p. ej. en Port Gellhorn: https://shazoo.ru/2026/11/25/194601 (25/11/2026)
+- Espejo del baño de casa (Triángulo / Y), estilos Everyday, Evening y Smoke & Gloss; salones para estilos especiales, se paga en cada renovación: https://xboxplay.games/gta-6/gta-6-how-to-reapply-lucia-aposs-makeup-fix-smudging-77860 (9/12/2026)
+- Descartado: "Freshen Up sube la concentración" (una sola fuente, y otra dice que el maquillaje no afecta a estadísticas).
+
+### 51_vodka
+- Ports no oficiales basados en archivos filtrados de consola; Take-Two pidió el 15/12 a GitHub cerrar 12 repositorios más; Nexus Mods: "Our advice is to sit tight for the official PC version": https://vgtimes.com/gaming-news/178085-nexus-mods-warns-gta-6-fans-away-from-unofficial-pc-ports.html (17/12/2026)
+- ~7.800 repositorios retirados de GitHub tras 11 avisos DMCA de Take-Two (desde el 24/11): https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html (1-2/12/2026)
+- VODKA como port no oficial (versiones 0.7.x, AMD/Linux) y Project-Kovak: https://vgtimes.com/games/gta-6/news/ (14-15/12/2026)
+- Sin PC oficial ni fecha: https://www.swisherpost.com/gaming/gta-6-updates-patch-notes-and-whats-next/ (17/12/2026). Malware en descargas falsas: ver 40_pc_estafa (Huntress).
+- Volumen "como instalar gta 6 vodka": vidIQ questions es (19/12/2026).
+
+### 52_bigfoot
+- Skunk Ape en Cottonmouth Lake, al sur de Hamlet, en Grassrivers; seguirlo hasta un muñeco (effigy): https://www.keengamer.com/articles/guides/11-biggest-gta-series-easter-eggs-in-gta-6-from-michaels-boat-to-vice-city/ (21/11/2026)
+- Gruñido grave, Concentración con L3+R3, seguirlo a pie, muñeco de madera con cuernos atado a un árbol, acercarse a las flores; Jason se desmaya y se ven unos pies enormes y peludos; Kirk paga 1.000 $ en la primera misión del Skunk Ape: https://www.gtabase.com/gta-6/articles/gta-6-bigfoot-location-how-to-find-the-skunk-ape (sin fecha)
+- Tres árboles con muñecos en Pelican Valley para Kirk: https://insider-gaming.com/skunk-ape-effigy-tree-locations-gta-6 (22/11/2026)
+
+### 53_mandy
+- Mandy, capítulo 1, vive en Key Lento, clienta de Brian Heder; Jason va a cobrarle el alquiler y acaba arreglando el fregadero; Lexie Shoaibi (voz y captura de movimiento), Nueva York, NYU Tisch, Zoe en The Good Fight: https://www.ibtimes.co.uk/gta-6-mandy-actress-lexie-shoaibi-reveals-identity-1834248 (24/11/2026)
+- "I didn't know a thing about this woman…"; teoría de fans de que es una asesina: https://www.dexerto.com/gta/gta-6s-mandy-actress-had-no-idea-about-her-viral-chapter-one-look-3436080/ (11/12/2026)
+- Descartados: truco de la bolsa de dinero (parcheado el 8/12, se solapa con 14_dinero), frase de Big Smoke en "Crosstown Traffic" (una sola fuente), pintura de Undead Nightmare (una sola fuente).
