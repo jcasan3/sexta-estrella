@@ -332,6 +332,45 @@ class Scenes:
         bd.rectangle([372, 40, 384, 640], fill=(220, 220, 230, 255)); bd.polygon([(390, 60), (390, 540), (680, 540)], fill=(250, 245, 235, 235)); bd.polygon([(366, 100), (366, 540), (120, 540)], fill=(240, 235, 225, 210))
         return dict(sky=sky, house=house, water=water, pier=pier, boat=boat)
 
+    def mk_lake(self):
+        """Lago Tallaloko de noche (ilustración original): pinos, cabaña con luz en el segundo piso y reflejo en el agua."""
+        sky = grad(H, [(0, (2, 4, 16)), (0.5, (14, 18, 48)), (0.6, (40, 30, 70)), (1, (40, 30, 70))], EXT)
+        d = ImageDraw.Draw(sky)
+        for _ in range(220):
+            x, y = rng.uniform(0, EXT), rng.uniform(0, 1000); r = rng.choice([1, 1, 2]); d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, int(rng.uniform(60, 210))))
+        mo = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); ImageDraw.Draw(mo).ellipse([EXT * 0.62, 220, EXT * 0.62 + 220, 440], fill=(240, 240, 255, 255)); sky.alpha_composite(glow(mo, 40, 0.8))
+        trees = Image.new("RGBA", (EXT, H), (0, 0, 0, 0)); td = ImageDraw.Draw(trees); r_ = np.random.default_rng(11)
+        for k in range(60):
+            x = k * EXT / 60 + r_.uniform(-20, 20); h = r_.uniform(260, 520); base = 1180
+            td.polygon([(x, base - h), (x - h * 0.22, base), (x + h * 0.22, base)], fill=(6, 18, 22, 255))
+        cabin = Image.new("RGBA", (620, 560), (0, 0, 0, 0)); cd = ImageDraw.Draw(cabin)
+        cd.rectangle([60, 220, 560, 540], fill=(40, 26, 22, 255)); cd.polygon([(20, 230), (310, 40), (600, 230)], fill=(26, 16, 14, 255))
+        for i in range(8): cd.line([(60, 250 + i * 36), (560, 250 + i * 36)], fill=(28, 18, 14, 255), width=4)
+        cd.rectangle([250, 130, 370, 215], fill=(255, 60, 60, 255)); cd.rectangle([110, 330, 210, 420], fill=(255, 190, 90, 230)); cd.rectangle([410, 330, 510, 420], fill=(60, 40, 30, 255))
+        cd.rectangle([270, 430, 350, 540], fill=(18, 10, 8, 255))
+        water = grad(H - 1180, [(0, (30, 26, 60)), (0.5, (12, 14, 36)), (1, (2, 4, 12))], EXT)
+        reeds = Image.new("RGBA", (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(reeds)
+        for k in range(40):
+            x = (k * 37) % W; h = 160 + (k * 53) % 200; rd.line([(x, H), (x + 10, H - h)], fill=(4, 10, 8, 255), width=6)
+        return dict(sky=sky, trees=trees, cabin=glow(cabin, 12, 0.5), water=water, reeds=reeds)
+
+    def mk_garage(self):
+        """Garaje con pizarra de conspiración (ilustración original): hilos rojos, notas y bombilla."""
+        bg = grad(H, [(0, (20, 18, 24)), (0.6, (34, 30, 36)), (0.62, (50, 46, 50)), (1, (24, 22, 26))], W)
+        d = ImageDraw.Draw(bg)
+        for i in range(12): d.line([(0, 1200 + i * 60), (W, 1200 + i * 60)], fill=(40, 36, 42, 255), width=3)
+        board = Image.new("RGBA", (900, 640), (0, 0, 0, 0)); bd = ImageDraw.Draw(board)
+        bd.rectangle([0, 0, 900, 640], fill=(150, 110, 70, 255), outline=(80, 56, 30, 255), width=16); r_ = np.random.default_rng(7)
+        pts = [(int(r_.uniform(80, 820)), int(r_.uniform(80, 560))) for _ in range(9)]
+        for i in range(len(pts)):
+            for j in (i + 2, i + 4):
+                if j < len(pts): bd.line([pts[i], pts[j]], fill=(220, 30, 40, 255), width=4)
+        cols = [(255, 240, 120), (255, 255, 255), (255, 180, 210), (170, 240, 255)]
+        for i, (x, y) in enumerate(pts):
+            bd.rectangle([x - 45, y - 35, x + 45, y + 35], fill=cols[i % 4] + (255,)); bd.ellipse([x - 8, y - 42, x + 8, y - 26], fill=(220, 30, 40, 255))
+            for k in range(3): bd.line([(x - 30, y - 12 + k * 14), (x + 25, y - 12 + k * 14)], fill=(60, 50, 60, 255), width=3)
+        return dict(bg=bg, board=board)
+
 SC = Scenes()
 
 def background(scene, t, beat_t, pin_state=None):
@@ -508,6 +547,28 @@ def background(scene, t, beat_t, pin_state=None):
             d.line([(xs, y), (xs + 70 + k * 9, y)], fill=(255, 190, 200, 80), width=3)
         bob = int(10 * math.sin(t * 1.6)); fr.alpha_composite(c["boat"].rotate(2.5 * math.sin(t * 1.3), resample=Image.BICUBIC), (W // 2 - 300, 560 + bob))
         fr.alpha_composite(c["pier"])
+        return fr
+    if scene == "lake":
+        c = SC.get("lake"); ox = int(200 + 70 * math.sin(t * 0.18))
+        fr = c["sky"].crop((ox // 3, 0, ox // 3 + W, H)).copy(); fr.alpha_composite(c["trees"].crop((ox // 2, 0, ox // 2 + W, H)))
+        fr.alpha_composite(c["cabin"], (W // 2 - 310 - (ox // 2 - 100), 640))
+        fr.alpha_composite(c["water"].crop((ox, 0, ox + W, c["water"].height)), (0, 1180)); d = ImageDraw.Draw(fr)
+        fl = 0.6 + 0.4 * math.sin(t * 7) * math.sin(t * 2.3)
+        for k in range(22):
+            y = 1200 + k * 30 + (t * 20 % 30); xs = W // 2 - 60 - (ox // 2 - 100) + 40 * math.sin(t * 1.7 + k)
+            d.line([(xs, y), (xs + 120 - k * 3, y)], fill=(255, 70, 70, int(120 * fl * (1 - k / 22))), width=4)
+        fr.alpha_composite(c["reeds"], (int(6 * math.sin(t * 1.2)), 0))
+        return fr
+    if scene == "garage":
+        c = SC.get("garage"); fr = c["bg"].copy()
+        z = 1 + 0.04 * math.sin(t * 0.5); bw = int(900 * z); bh = int(640 * z)
+        fr.alpha_composite(c["board"].resize((bw, bh), Image.BILINEAR), (W // 2 - bw // 2, 380))
+        fl = 1.0 if (int(t * 8) % 23) not in (0, 3) else 0.35
+        li = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(li).ellipse([W // 2 - 500, -300, W // 2 + 500, 700], fill=(255, 220, 150, int(90 * fl)))
+        fr.alpha_composite(li.filter(ImageFilter.GaussianBlur(80))); d = ImageDraw.Draw(fr)
+        sw = int(16 * math.sin(t * 1.4)); d.line([(W // 2, 0), (W // 2 + sw, 230)], fill=(30, 30, 30, 255), width=5)
+        d.ellipse([W // 2 + sw - 34, 220, W // 2 + sw + 34, 290], fill=(255, 240, 190, int(255 * fl)))
+        if fl < 1: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 90)))
         return fr
     raise ValueError(scene)
 
@@ -778,6 +839,13 @@ class Beat:
                 caps.append(cp)
             c["caps"] = caps; c["title"] = big_text_lines(b["text"], 120, max_lines=2) if b.get("text") else []
             if b.get("sub"): c["sub"] = simple(b["sub"], 52, WHITE, "black", stroke=5, max_w=960)
+        elif fx == "steps":
+            c["head"] = label(b.get("head", "PASO A PASO"), CYAN); c["rows"] = []
+            for i, txt in enumerate(b["steps"]):
+                bd = badge("num", 120); f = F(86); d = ImageDraw.Draw(bd); s_ = str(i + 1); d.text((60 - f.getlength(s_) / 2, 4), s_, font=f, fill=BLACK)
+                tx = simple(txt, 74, WHITE, "black", stroke=6, max_w=760); row = Image.new("RGBA", (980, max(130, tx.height + 10)), (0, 0, 0, 0))
+                rr = ImageDraw.Draw(row); rr.rounded_rectangle([60, 8, 975, row.height - 8], radius=30, fill=(20, 10, 40, 200), outline=CYAN + (255,), width=4)
+                row.alpha_composite(bd, (0, (row.height - 120) // 2)); row.alpha_composite(tx, (150, (row.height - tx.height) // 2)); c["rows"].append(row)
         elif fx == "achv":
             tb = Image.new("RGBA", (960, 230), (0, 0, 0, 0)); d = ImageDraw.Draw(tb)
             d.rounded_rectangle([0, 0, 960, 230], radius=115, fill=(28, 28, 34, 245), outline=GREEN + (255,), width=8)
@@ -974,6 +1042,14 @@ class Beat:
                     p = ease(min(1, k / 0.6)); x = W / 2 + (-210 if j == 0 else 210) * p; yy = 760 - 200 * math.sin(math.pi * min(1, k / 0.6)) + 120 * p
                     paste(fr, cp, x, yy, 0.6 + 0.6 * p, 1, rot=int((1 - p) * (40 if j else -40)))
             if "sub" in c: paste(fr, c["sub"], W / 2, 1230, 1, slam(t, 0.3, 0.3)[1])
+        elif fx == "steps":
+            paste(fr, c["head"], W / 2, 330, slam(t, 0.0, 0.25)[0], slam(t, 0.0, 0.25)[1])
+            n = len(c["rows"]); span = max(0.4, self.dur - 0.8); gap = 170; y0 = 720 - (n - 1) * gap / 2
+            cur = max([i for i in range(n) if t >= 0.1 + span * i / n] or [0])
+            for i, r in enumerate(c["rows"]):
+                t0 = 0.1 + span * i / n; s_, a_ = slam(t, t0, 0.22)
+                if a_ <= 0: continue
+                paste(fr, r, W / 2, y0 + i * gap, s_ * (1.06 if i == cur else 0.94), a_ * (1.0 if i == cur else 0.55))
         elif fx == "achv":
             e = ease(min(1, t / 0.45)); y = lerp(-200, 640, e); paste(fr, c["toast"], W / 2, y, 1, 1)
             if c["label"] is not None and t > 0.5:
