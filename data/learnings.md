@@ -65,3 +65,16 @@
 ## Hipótesis lote 28 dic - 3 ene (v2.5)
 - Cambios: voz premium de vidIQ (Francisco) en los 7 vídeos; fondos nuevos "farm" y "dock"; gráfico "achv"; 3 vídeos sin "Sígueme" final (48, 51, 52) frente a 4 con él.
 - Hipótesis: con voz premium, % visto medio del lote ≥ 10 puntos por encima del lote v2.4 (Kokoro) medido a los 7 días; los vídeos sin CTA final retienen ≥ 5 puntos más que los que lo llevan. Comprobar el 9/1 (todo el lote tendrá 7 días el 10/1).
+
+- **Resultado (26/12):** pendiente: el lote v2.5 no se ha publicado (sin "sí"). El 22/12 Vic pidió cambiar 47, 48 y 51 por 54 (Paul Walker), 55 (Dexter) y 56 (pista de GTA 7). Se rehicieron: 54 con voz premium (ya pagada), 55 y 56 con Kokoro.
+- **Resultado v2.4 (26/12):** CONFIRMADA. Secretos: Scarface 85,7 %, Tortugas 71 %, alien 60 %, Mario 50 % (media 67 %). PC y ajustes NO superaron 10 vistas (8 y 9).
+
+## 2026-12-26: informe semanal 6 (ver data/reports/2026-12-26.md)
+- El canal despega: los secretos con lugar concreto hacen 800-1.150 vistas cada uno desde el 20/12 (antes 0-16). ~8.500 vistas en total, 5 suscriptores.
+- Los que más retienen (Scarface 86 %, Tortugas 71 %) son guías paso a paso con el lugar exacto. El búnker supera el 100 % por bucle (código en el título y al final).
+- Las cifras de ventas también tiran (1.158). Las guías técnicas (PC, ajustes) no.
+- 19:00 CDMX sigue funcionando (979 vistas en 8 h).
+
+## Hipótesis lote 4-10 ene (v2.6)
+- Cambios: mapa con ubicación siempre en la frase 2 (antes del segundo ~5); pasos numerados en pantalla (gráfico "steps"); fondos "lake" y "garage"; 7 secretos/guías; voz Kokoro (sin créditos para la premium).
+- Hipótesis: % visto medio del lote ≥ 65 % (secretos v2.4: 67 % de media, lote completo 59 %) y ≥ 800 vistas de media a los 3 días. Además, comparar con el lote v2.5 (voz premium) a igualdad de tema. Comprobar el 16/1.

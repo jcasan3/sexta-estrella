@@ -1,70 +1,160 @@
 {
- "batch": "2026-12-19",
- "style": "v2.5 (voz premium vidIQ Francisco)",
- "status": "borradores en vidIQ, pendientes del sí de Vic",
- "commit_videos": "f526adf5fd69ac59e8a589d39f59e6a532160e4f",
- "voiceover_jobs": [
-  "job_31c1ceb4-07af-42b5-8768-4680079a597d",
-  "job_76cf36a1-2302-4743-a88a-0b493ae0266d"
- ],
- "drafts": [
-  {
-   "id": "51_vodka",
-   "postId": "5a5f29fd-8b9e-47ad-8c87-5d664e0d995e",
-   "revision": "1299b079",
-   "uploadId": "c5070786-d725-4be2-95f6-a8c53cca64bb",
-   "publishAt": "2026-12-29T01:00:00Z",
-   "composeJob": "job_4221705b-1689-41a4-b3b6-a2c7d5da271f"
-  },
-  {
-   "id": "48_xbox_logro",
-   "postId": "d9c85ed9-5ec9-4e86-a2fd-b2785c2de68d",
-   "revision": "7e8c9d15",
-   "uploadId": "82e6b14c-05c2-4f7d-9755-0b94833869a9",
-   "publishAt": "2026-12-30T01:00:00Z",
-   "composeJob": "job_98c28b88-e42d-4b6f-ab8a-6d26139b18c8"
-  },
-  {
-   "id": "52_bigfoot",
-   "postId": "160d2091-4cb7-4b31-9f2d-1b9a6bc522e2",
-   "revision": "2bfb30d6",
-   "uploadId": "c58eb98b-20c0-4238-94e9-8df2ecc95c4c",
-   "publishAt": "2026-12-31T01:00:00Z",
-   "composeJob": "job_8dc92093-2949-43cf-b08c-ccf6d8ca687e"
-  },
-  {
-   "id": "47_estiercol",
-   "postId": "69b89911-8406-4cf1-b6c7-16d693c2081f",
-   "revision": "dd430e9a",
-   "uploadId": "82c94aac-cf51-43d4-b437-f2d1e96fe11c",
-   "publishAt": "2027-01-01T01:00:00Z",
-   "composeJob": "job_e1db82b0-e375-4a5c-88d0-ace797e69fc1"
-  },
-  {
-   "id": "49_barco_michael",
-   "postId": "94e52ec9-53f8-4b96-8571-80a1563894c6",
-   "revision": "a9a84814",
-   "uploadId": "7c98bf96-d2a9-4add-9988-b82b5a9ac967",
-   "publishAt": "2027-01-02T01:00:00Z",
-   "composeJob": "job_ef81c110-612d-45fa-81cc-308c3330a2dd"
-  },
-  {
-   "id": "53_mandy",
-   "postId": "e2b7c3fc-5cc3-4901-8469-f8c9f7ada7e7",
-   "revision": "f1482a4c",
-   "uploadId": "7786594c-ff17-47a4-9494-320c75b2887d",
-   "publishAt": "2027-01-03T01:00:00Z",
-   "composeJob": "job_2e0f6ecc-83a7-4ece-a8c9-515b5e7f3cdf"
-  },
-  {
-   "id": "50_maquillaje",
-   "postId": "e57af1e6-182e-4208-ad94-252f4fae67f9",
-   "revision": "9486ffbb",
-   "uploadId": "b876f1fd-d90b-4006-9a2c-251b5d56855b",
-   "publishAt": "2027-01-04T01:00:00Z",
-   "composeJob": "job_9a78aed5-c920-4260-be27-7733d45d5df9"
-  }
- ],
+ "status": "borradores en vidIQ, pendientes del sí de Vic (dos lotes: 28 dic - 3 ene y 4 - 10 ene)",
+ "batch_2026-12-19": {
+  "style": "v2.5 (voz premium vidIQ en 48-53 y 54; Kokoro en 55 y 56)",
+  "note": "El 22/12 Vic pidió sustituir 47_estiercol, 48_xbox_logro y 51_vodka por 54, 55 y 56. Los borradores viejos de 47/48/51 siguen en vidIQ pero NO se publican. El 26/12 se volvieron a poner las horas de 52/49/53/50 (se habían perdido).",
+  "commit_videos": [
+   "f526adf5fd69ac59e8a589d39f59e6a532160e4f",
+   "64a0d06affd9d2ce5e9c35b3b018d5808ed50254",
+   "cd94133527b578778fb824cd8187e3a5e24b9110"
+  ],
+  "voiceover_jobs": [
+   "job_31c1ceb4-07af-42b5-8768-4680079a597d",
+   "job_76cf36a1-2302-4743-a88a-0b493ae0266d",
+   "job_ebb98bbf-ced5-4a8d-b780-8fcb9c7ef974",
+   "job_1e730f53-6803-46e5-ba49-5069253d047d"
+  ],
+  "drafts": [
+   {
+    "id": "54_paulwalker",
+    "postId": "ba0723cf-adbe-426c-9972-4ed7dd88c4f7",
+    "revision": "01e68b49",
+    "uploadId": "1d1977c8-3fe0-459b-a593-0d562b1852eb",
+    "publishAt": "2026-12-29T01:00:00Z",
+    "composeJob": "job_e86a248e-b9ac-4359-91e4-e59b0b3eb942",
+    "voice": "premium (job_ebb98bbf-ced5-4a8d-b780-8fcb9c7ef974)"
+   },
+   {
+    "id": "55_dexter",
+    "postId": "3c930f2c-060e-420d-a988-a1738a0e4a83",
+    "revision": "6cc145e1",
+    "uploadId": "ab363794-3c65-4f0d-a1b4-a73ba78a5a57",
+    "publishAt": "2026-12-30T01:00:00Z",
+    "voice": "kokoro"
+   },
+   {
+    "id": "52_bigfoot",
+    "postId": "160d2091-4cb7-4b31-9f2d-1b9a6bc522e2",
+    "revision": "339e52e0",
+    "uploadId": "c58eb98b-20c0-4238-94e9-8df2ecc95c4c",
+    "publishAt": "2026-12-31T01:00:00Z",
+    "composeJob": "job_8dc92093-2949-43cf-b08c-ccf6d8ca687e"
+   },
+   {
+    "id": "56_gta7",
+    "postId": "ef31d74b-1457-4136-9273-cfcad203cc7b",
+    "revision": "b11a48ba",
+    "uploadId": "d4566c3f-3d89-4924-9921-877ec16a3a3f",
+    "publishAt": "2027-01-01T01:00:00Z",
+    "voice": "kokoro (la voz premium job_1e730f53 duraba 45 s y no había créditos para montarla)"
+   },
+   {
+    "id": "49_barco_michael",
+    "postId": "94e52ec9-53f8-4b96-8571-80a1563894c6",
+    "revision": "9e719ba9",
+    "uploadId": "7c98bf96-d2a9-4add-9988-b82b5a9ac967",
+    "publishAt": "2027-01-02T01:00:00Z",
+    "composeJob": "job_ef81c110-612d-45fa-81cc-308c3330a2dd"
+   },
+   {
+    "id": "53_mandy",
+    "postId": "e2b7c3fc-5cc3-4901-8469-f8c9f7ada7e7",
+    "revision": "87ba175e",
+    "uploadId": "7786594c-ff17-47a4-9494-320c75b2887d",
+    "publishAt": "2027-01-03T01:00:00Z",
+    "composeJob": "job_2e0f6ecc-83a7-4ece-a8c9-515b5e7f3cdf"
+   },
+   {
+    "id": "50_maquillaje",
+    "postId": "e57af1e6-182e-4208-ad94-252f4fae67f9",
+    "revision": "7622d6aa",
+    "uploadId": "b876f1fd-d90b-4006-9a2c-251b5d56855b",
+    "publishAt": "2027-01-04T01:00:00Z",
+    "composeJob": "job_9a78aed5-c920-4260-be27-7733d45d5df9"
+   }
+  ],
+  "discarded": [
+   {
+    "id": "47_estiercol",
+    "postId": "69b89911-8406-4cf1-b6c7-16d693c2081f",
+    "revision": "dd430e9a",
+    "uploadId": "82c94aac-cf51-43d4-b437-f2d1e96fe11c",
+    "publishAt": "2027-01-01T01:00:00Z",
+    "composeJob": "job_e1db82b0-e375-4a5c-88d0-ace797e69fc1"
+   },
+   {
+    "id": "48_xbox_logro",
+    "postId": "d9c85ed9-5ec9-4e86-a2fd-b2785c2de68d",
+    "revision": "7e8c9d15",
+    "uploadId": "82e6b14c-05c2-4f7d-9755-0b94833869a9",
+    "publishAt": "2026-12-30T01:00:00Z",
+    "composeJob": "job_98c28b88-e42d-4b6f-ab8a-6d26139b18c8"
+   },
+   {
+    "id": "51_vodka",
+    "postId": "5a5f29fd-8b9e-47ad-8c87-5d664e0d995e",
+    "revision": "1299b079",
+    "uploadId": "c5070786-d725-4be2-95f6-a8c53cca64bb",
+    "publishAt": "2026-12-29T01:00:00Z",
+    "composeJob": "job_4221705b-1689-41a4-b3b6-a2c7d5da271f"
+   }
+  ]
+ },
+ "batch_2026-12-26": {
+  "style": "v2.6 (Kokoro; mapa en la frase 2, gráfico steps, fondos lake y garage)",
+  "commit_videos": "cd94133527b578778fb824cd8187e3a5e24b9110",
+  "drafts": [
+   {
+    "id": "57_cabana",
+    "postId": "4e9c9a6e-6d1a-48ae-97b4-1ebd5456a4fb",
+    "revision": "e51e4c0f",
+    "uploadId": "89003e90-e1ee-4053-95d6-bb9b51baa6fd",
+    "publishAt": "2027-01-05T01:00:00Z"
+   },
+   {
+    "id": "58_karen",
+    "postId": "fe9d4416-8c67-4c5d-b793-40b39cc46513",
+    "revision": "23d5c3f5",
+    "uploadId": "3ea5e8f2-d2d1-4155-82fb-14a3197bf78e",
+    "publishAt": "2027-01-06T01:00:00Z"
+   },
+   {
+    "id": "59_tatuaje",
+    "postId": "e3f0120b-f059-46e4-90eb-59e86d476ca2",
+    "revision": "e816590d",
+    "uploadId": "9ca54903-7070-46af-ac5c-33336fe1586a",
+    "publishAt": "2027-01-07T01:00:00Z"
+   },
+   {
+    "id": "60_vicki",
+    "postId": "e3ec0b3b-e121-4fe1-b1db-8b19d63341ec",
+    "revision": "a5362c44",
+    "uploadId": "2b53cdbd-bf46-4408-bc3d-ab472a17427b",
+    "publishAt": "2027-01-08T01:00:00Z"
+   },
+   {
+    "id": "61_pescar",
+    "postId": "377984d9-5197-4f95-bc98-48fa2fb02696",
+    "revision": "bd394590",
+    "uploadId": "ae67aee9-ea85-425f-9234-22364b0709b2",
+    "publishAt": "2027-01-09T01:00:00Z"
+   },
+   {
+    "id": "62_casa_ovni",
+    "postId": "26ea24a4-05d2-41a8-a806-8c12cf4cf8cd",
+    "revision": "b193c1c6",
+    "uploadId": "16258e66-e05d-4752-927a-1475bfea2cb7",
+    "publishAt": "2027-01-10T01:00:00Z"
+   },
+   {
+    "id": "63_asesino",
+    "postId": "357f4f32-821d-4376-aa9d-4ab15c6ba9cf",
+    "revision": "2e2202f9",
+    "uploadId": "c99d29b2-3230-47bb-9320-edbf1778f3bd",
+    "publishAt": "2027-01-11T01:00:00Z"
+   }
+  ]
+ },
  "history_2026_12_13": {
   "note": "Lote 13-19 dic + extras + 31/33/35/25/14: aprobados por Vic el 14/12; todos subidos a YouTube y programados hasta el 28/12 01:00 UTC (ver published.json).",
   "approved_order": [
