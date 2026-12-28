@@ -208,5 +208,24 @@
       }
     ],
     "plan_subidas": "Si Vic aprueba: 29/12 -> 64_npc, 66_casa_jason, 56_gta7; 30/12 -> 65_vicesquad, 49_barco_michael, 53_mandy; 31/12 -> 50, 57, 58; 1/1 -> 59, 60, 61; 2/1 -> 62, 63."
+  },
+  "manual_vic_2026-12-28": {
+    "status": "Vic los sube a mano a YouTube (13:00 CDMX, 29 dic - 3 ene). No subirlos ni publicarlos con vidIQ.",
+    "videos": [
+      "64_npc",
+      "66_casa_jason",
+      "65_vicesquad",
+      "67_pennywise",
+      "68_silenthill",
+      "69_portal"
+    ],
+    "fechas": {
+      "64_npc": "29 dic",
+      "66_casa_jason": "30 dic",
+      "65_vicesquad": "31 dic",
+      "67_pennywise": "1 ene",
+      "68_silenthill": "2 ene",
+      "69_portal": "3 ene"
+    }
   }
 }

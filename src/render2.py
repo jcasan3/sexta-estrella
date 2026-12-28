@@ -388,6 +388,7 @@ def photo_assets(name):
     bg = Image.blend(bg, Image.new("RGB", (W, H), (12, 4, 30)), 0.5).convert("RGBA")
     cw = 1000; ch = int(cw * im.height / im.width)
     if ch > 1000: ch = 1000; cw = int(ch * im.width / im.height)
+    if im.width / im.height > 1.2: ch = 780  # apaisadas: tarjeta más alta, recortada en torno al foco
     mask = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=34, fill=255)
     frame = Image.new("RGBA", (cw + 40, ch + 40), (0, 0, 0, 0)); fd = ImageDraw.Draw(frame)
     fd.rounded_rectangle([4, 4, cw + 35, ch + 35], radius=46, fill=(0, 0, 0, 255))
@@ -399,11 +400,15 @@ def photo_assets(name):
 def photo_frame(st, bt):
     a = photo_assets(st["img"]); im = a["im"]; cw, ch = a["cw"], a["ch"]
     fr = a["bg"].copy()
-    p = min(1.0, bt / max(0.5, st["dur"])); z = 1.0 + 0.14 * p if st.get("kb", "in") == "in" else 1.14 - 0.14 * p
+    zm = st.get("zmax", 1.14)
+    p = min(1.0, bt / max(0.5, st["dur"])); z = 1.0 + (zm - 1) * ease(p) if st.get("kb", "in") == "in" else zm - (zm - 1) * ease(p)
     fx_, fy_ = st.get("focus", (0.5, 0.4))
-    sw, sh = im.width / z, im.height / z
+    r = cw / ch; bw = min(im.width, im.height * r); bh = bw / r
+    sw, sh = bw / z, bh / z
     x0 = min(max(0, fx_ * im.width - sw / 2), im.width - sw); y0 = min(max(0, fy_ * im.height - sh / 2), im.height - sh)
     card = im.crop((int(x0), int(y0), int(x0 + sw), int(y0 + sh))).resize((cw, ch), Image.BILINEAR).convert("RGBA")
+    if st.get("fog"):  # niebla que va tapando la foto (p. ej., Silent Hill)
+        k = min(1.0, 0.15 + 0.85 * ease(p * 1.4)); card = Image.blend(card, Image.new("RGBA", card.size, (200, 200, 205, 255)), 0.78 * k)
     card.putalpha(a["mask"])
     e = ease(min(1, bt / 0.3)); sc = 0.86 + 0.14 * e; yoff = int(80 * (1 - e))
     fr_ = a["frame"]; cy = CARD_CY + yoff
@@ -1174,7 +1179,7 @@ class Video:
             bt = Beat(b, n, i, prev); self.beats.append(bt)
             if bt.end_pin: prev = bt.end_pin
             if b["scene"] == "photo":
-                bt.pin_state = dict(img=b["img"], focus=tuple(b.get("focus", (0.5, 0.4))), kb=b.get("kb", "in"), dur=bt.dur, credit=b.get("credit", "Imagen: Rockstar Games"))
+                bt.pin_state = dict(img=b["img"], focus=tuple(b.get("focus", (0.5, 0.4))), kb=b.get("kb", "in"), fog=b.get("fog", False), zmax=b.get("zmax", 1.14), dur=bt.dur, credit=b.get("credit", "Imagen: Rockstar Games"))
             elif b["scene"] == "realmap":
                 if prev_view is None:
                     MW_, MH_ = map_assets()["size"]; prev_view = (MW_ / 2, MH_ / 2, 1.0)

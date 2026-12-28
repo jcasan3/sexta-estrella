@@ -1113,3 +1113,68 @@ PRON = [
  ("Peach Palm Drive", "pich palm dráiv"), ("Key Lento", "ki lento"), ("Liberty City", "líberti síti"), ("Fabien", "fabián"),
  ("Amanda", "amanda"), ("Leonida", "leónida"),
 ] + PRON
+
+# ---------------- Tanda para Vic (28/12/2026, la sube él a mano): v3 con más fotos y mapa.
+# Fotos de Vic en assets/photos (ver assets/photos/CATALOGO.md).
+MAP_HAYMARKET = (2870, 2318); MAP_CROSSTOWN = (2360, 2194); MAP_HAMLET = (1850, 3290)
+VIDEOS2 += [
+ dict(id="67_pennywise", title="¿Dónde está el payaso de IT en GTA 6? #Shorts",
+  desc="Easter egg de Pennywise (IT) en GTA 6: ve de noche, mejor después de medianoche, al edificio Haymarket, en el oeste de Ocean Beach, del lado de la bahía frente a Starfish Island. En el vestíbulo hay un globo rojo junto a un ascensor fuera de servicio: toma el ascensor de la derecha, que está lleno de globos, y elige el piso de arriba. Se apaga la luz y aparece un payaso con un machete. Después desaparece; al salir, mira el suelo: hay un boleto de feria de broma que promete ropa interior limpia gratis. Funciona con Jason o con Lucía. Fuentes: VICE, TheClick, NoobFeed y Gaming Deputy. Foto: Rockstar Games. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #Pennywise",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 pennywise", "gta 6 payaso", "gta 6 it", "gta 6 payaso ascensor", "gta 6 haymarket", "gta 6 ocean beach", "gta 6 secretos", "gta 6 terror"],
+  beats=[
+   dict(say="¿Dónde está el payaso de IT en GTA 6?", scene="photo", img="payaso_ascensor.png", focus=(0.7, 0.35), fx="tag", text="¿EL PAYASO DE IT?", sub="EN GTA 6", color="red", sfx="boom"),
+   dict(say="Ve al edificio Haymarket, en el oeste de Ocean Beach.", scene="realmap", fx="none", to=MAP_HAYMARKET + (5.5,), name="HAYMARKET", sfx="whoosh"),
+   dict(say="Ve de noche. Mejor después de medianoche.", scene="photo", img="vice_city_skyline.png", focus=(0.55, 0.4), kb="out", fx="tag", text="DE NOCHE", sfx="pop"),
+   dict(say="En el vestíbulo hay un globo rojo junto a un ascensor averiado.", scene="motel", fx="alert", head="AVERIADO", lines=["Globo rojo", "Ascensor fuera", "de servicio"], btn="ESE NO", sfx="pop"),
+   dict(say="Toma el de la derecha: está lleno de globos. Y sube.", scene="motel", fx="steps", head="EL ASCENSOR", steps=["El de la derecha", "Lleno de globos", "Piso de arriba"], sfx="pop"),
+   dict(say="Se va la luz... y aparece un payaso con un machete.", scene="photo", img="payaso_ascensor.png", focus=(0.75, 0.45), fx="tag", text="¡CON MACHETE!", color="red", sfx="slam"),
+   dict(say="Es un guiño a Pennywise, el payaso de IT.", scene="night", fx="big", label="UN GUIÑO A", value="IT", sub="Pennywise, de Stephen King", sfx="boom"),
+   dict(say="Luego desaparece. Al salir, mira el suelo.", scene="motel", fx="achv", head="OBJETO ENCONTRADO", text="Boleto de feria", label="ES UNA BROMA", sfx="pop"),
+   dict(say="El boleto promete ropa interior limpia gratis.", scene="motel", fx="big", label="EL BOLETO PROMETE", value="CALZONES", sub="limpios y gratis", sfx="boom"),
+   dict(say="¿Te habría asustado?", scene="night", fx="vs", a="SÍ", b="NO", sfx="boom"),
+   CTA2,
+  ]),
+ dict(id="68_silenthill", title="¿Silent Hill está en GTA 6? (código 955214) #Shorts",
+  desc="Easter egg de Silent Hill en GTA 6: el Hotel Marbelle, en Crosstown (Vice City), junto a Pizza Pete, con las ventanas tapiadas y un cartel de se vende. La puerta está cerrada: entra por la puerta de atrás del callejón de la izquierda. En la planta baja hay una caja fuerte; sube por las escaleras hasta el techo y se va la luz, las paredes se llenan de símbolos rojos y Vice City desaparece en la niebla. El código está pintado en la pared y en una libreta del techo: 955214. Ábrela en la planta baja: dinero, un reloj de lujo, y la niebla se va. Funciona con Jason o con Lucía. Fuentes: VGC, Beebom, Gfinity Esports, KeenGamer y GTA BOOM. Fotos: Rockstar Games. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #SilentHill",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 silent hill", "gta 6 marbelle hotel", "gta 6 hotel embrujado", "gta 6 codigo caja fuerte", "gta 6 955214", "gta 6 niebla", "gta 6 secretos", "gta 6 crosstown"],
+  beats=[
+   dict(say="¿Silent Hill está en GTA 6?", scene="photo", img="jason_lucia_fuego.png", focus=(0.5, 0.45), fx="tag", text="¿SILENT HILL EN GTA 6?", color="red", sfx="boom"),
+   dict(say="Ve al Hotel Marbelle, en Crosstown, Vice City.", scene="realmap", fx="none", to=MAP_CROSSTOWN + (5.5,), name="HOTEL MARBELLE", sfx="whoosh"),
+   dict(say="Tiene las ventanas tapiadas y un cartel de se vende.", scene="motel", fx="big", label="BÚSCALO", value="TAPIADO", sub="cartel de se vende · junto a Pizza Pete", sfx="boom"),
+   dict(say="La puerta está cerrada. Entra por atrás, por el callejón de la izquierda.", scene="motel", fx="steps", head="CÓMO ENTRAR", steps=["Callejón izquierdo", "Puerta de atrás", "Caja fuerte: abajo"], sfx="pop"),
+   dict(say="Sube por las escaleras hasta el techo... y se va la luz.", scene="sewer", fx="stamp", text="APAGÓN", sfx="slam"),
+   dict(say="Las paredes se llenan de símbolos rojos. Y Vice City desaparece en la niebla.", scene="photo", img="vice_city_skyline.png", focus=(0.5, 0.4), fog=True, fx="tag", text="NIEBLA EN VICE CITY", sfx="riser"),
+   dict(say="El código está pintado en la pared.", scene="sewer", fx="big", label="EN LA PARED", value="955214", sub="y en una libreta del techo", sfx="boom"),
+   dict(say="Baja y abre la caja: nueve, cinco, cinco, dos, uno, cuatro.", scene="motel", fx="keypad", code="955214", label="CAJA FUERTE", ok="ABIERTA", t1=0.6, dt=0.34, sfx="keys"),
+   dict(say="Dentro hay dinero y un reloj de lujo. Y la niebla se va.", scene="city", fx="list", items=[("ok", "Dinero"), ("ok", "Reloj de lujo"), ("ok", "Adiós niebla")]),
+   dict(say="Funciona con Jason o con Lucía.", scene="photo", img="jason_lucia_fuego.png", focus=(0.5, 0.4), kb="out", fx="tag", text="JASON O LUCÍA", sfx="pop"),
+   dict(say="¿Te atreves a entrar?", scene="night", fx="vs", a="SÍ", b="NI LOCO", sfx="boom"),
+   CTA2,
+  ]),
+ dict(id="69_portal", title="¿Cómo abrir el portal a Vice City 2002 en GTA 6? #Shorts",
+  desc="Easter egg del portal a Vice City 2002 en GTA 6: empieza en la torre de radio Badger R&D de Key Lento, junto a la tienda Nifty Threads; sube al cuarto de arriba, da la luz y enciende la tele. Luego visita en orden las 12 subestaciones de LPL y en cada una pulsa una tecla del truco 'LIFE IS PASSING ME BY' de GTA: Vice City (2002). Sin viaje rápido ni cambiar de personaje, o vuelves a empezar. Al terminar te llega un mensaje: 'U-235 REACTOR2 19-06'. Ve entre las 7 de la tarde y las 6 de la mañana al Reactor 2 de la central T.H., al este de Hamlet, y baja la palanca junto a la puerta: se abre un portal morado al Malibu Club de 2002, con gráficos de PS2 y Kent Paul arriba. Premio: la camisa hawaiana y la moto de Tommy Vercetti. Fuentes: AllThings.How, NoobFeed, GameBoost, U7Buy, MagicGameWorld y Hold To Reset. Foto: Rockstar Games. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #ViceCity",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 portal vice city", "gta 6 vice city 2002", "gta 6 tommy vercetti", "gta 6 malibu club", "gta 6 subestaciones", "gta 6 reactor 2", "gta 6 secretos", "gta 6 camisa tommy"],
+  beats=[
+   dict(say="¿Cómo abrir el portal a Vice City 2002?", scene="photo", img="portal_vicecity_lucia.png", focus=(0.55, 0.4), fx="tag", text="¿UN PORTAL A 2002?", sfx="boom"),
+   dict(say="Empieza en la torre de radio de Key Lento.", scene="realmap", fx="none", to=MAP_KEYLENTO + (5.0,), name="TORRE DE RADIO", sfx="whoosh"),
+   dict(say="Sube al cuarto de arriba, da la luz y enciende la tele.", scene="studio", fx="steps", head="EN LA TORRE", steps=["Sube arriba", "Da la luz", "Enciende la tele"], sfx="pop"),
+   dict(say="Luego visita doce subestaciones eléctricas, en orden.", scene="city", fx="big", label="LUEGO", value="12", sub="subestaciones LPL, en orden", sfx="boom"),
+   dict(say="En cada una pulsas una tecla de un truco del Vice City de 2002.", scene="highway", fx="timeline", points=[("2002", "EL TRUCO"), ("2026", "LA LLAVE")], sfx="riser"),
+   dict(say="Sin viaje rápido ni cambiar de personaje, o vuelves a empezar.", scene="police", fx="list", items=[("no", "Viaje rápido"), ("no", "Cambiar de personaje")]),
+   dict(say="Al terminar te llega un mensaje: Reactor 2.", scene="night", fx="phone", app="MENSAJE", items=[("DESCONOCIDO", "U-235 REACTOR2 19-06")], sfx="pop"),
+   dict(say="Ve de noche a la central eléctrica al este de Hamlet.", scene="realmap", fx="none", to=MAP_HAMLET + (4.5,), name="HAMLET", sfx="whoosh"),
+   dict(say="Baja la palanca junto al reactor... y se abre el portal.", scene="photo", img="portal_vicecity_lucia.png", focus=(0.53, 0.4), kb="in", zmax=2.3, fx="tag", text="¡EL PORTAL!", color="red", sfx="slam"),
+   dict(say="Cruzas al Malibu Club de 2002, con gráficos de PS2.", scene="stage", fx="big", label="CRUZAS AL", value="MALIBU CLUB", sub="gráficos de PS2 · Kent Paul arriba", sfx="boom"),
+   dict(say="Y te llevas la camisa hawaiana y la moto de Tommy Vercetti.", scene="beach", fx="achv", head="RECOMPENSA", text="Camisa y moto de Tommy", label="TOMMY VERCETTI", sfx="pop"),
+   dict(say="¿Lo vas a intentar?", scene="night", fx="vs", a="SÍ", b="PASO", sfx="boom"),
+   CTA2,
+  ]),
+]
+PRON = [
+ ("Haymarket", "jéimarket"), ("Starfish Island", "stárfish áiland"), ("IT", "it"), ("Pennywise", "péniguais"), ("Stephen King", "stíven king"),
+ ("Silent Hill", "sáilent jil"), ("Marbelle", "marbél"), ("Crosstown", "króstaun"), ("Pizza Pete", "pitsa pit"),
+ ("Malibu Club", "málibu klab"), ("Tommy Vercetti", "tómi verchéti"), ("Hamlet", "jámlet"), ("PS2", "pe ese dos"), ("Kent Paul", "kent pol"),
+] + PRON
