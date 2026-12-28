@@ -5,6 +5,13 @@ Canal de Shorts sobre GTA 6 en español neutro/latino. YouTube: @laasextaestrell
 ## Enfoque (decidido por Vic el 28/12/2026)
 Todo el contenido es de **easter eggs y posibles easter eggs** de GTA 6: secretos con ubicación exacta, guiños a películas, series y otros juegos, misterios, códigos y teorías de la comunidad. Títulos en pregunta ("¿Dónde está X en GTA 6?", "¿Está Y en GTA 6?"). Nada de guías técnicas ni noticias genéricas. Las teorías y posibles easter eggs se presentan como tales ("la comunidad cree", "sin confirmar").
 
+### Estilo v3 (desde el 28/12/2026, a Vic le encanta: "más didáctico, más imágenes")
+- Cada lugar que se nombra: escena `realmap` con zoom sobre el mapa de Leonida hasta ese punto (`to=(x, y, zoom)`, coordenadas en píxeles de `assets/photos/mapa_leonida_gta6mapcity.png`; ver MAP_* en `src/content2.py`). Al menos 1-2 zooms por vídeo.
+- Cada personaje que se nombra (Jason, Lucía...): su foto con la escena `photo` y el gráfico `tag`. Si se habla del easter egg y hay foto suya, se enseña (`zmax` para acercarse al detalle, `fog` para niebla).
+- Fotos disponibles y qué es cada una: `assets/photos/CATALOGO.md`. No se cogen fotos de internet; si falta una, se le pide a Vic por la app.
+- Alternar fotos, mapa y gráficos: nunca dos escenas iguales seguidas salvo zoom de mapa a mapa.
+- Vídeos que Vic sube a mano: `data/pending.json` → `manual_vic_*`. Esos no se suben con vidIQ.
+
 Imagen del canal: `branding/` (perfil 800x800 y banner 2560x1440, generados con `branding/make_branding.py`).
 
 ## Reglas fijas
