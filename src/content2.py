@@ -1043,3 +1043,73 @@ PRON = [
  ("PlayStation LifeStyle", "pléistéishon láifstail"), ("Belville", "bélvil"),
  ("Alvin", "álvin"), ("Focus", "fócus"), ("Moses", "móuses"),
 ] + PRON
+
+# ---------------- Prueba v3 (28/12/2026, pedida por Vic): fotos del juego que aportó Vic y zoom sobre
+# el mapa de Leonida (gta6map.city) hasta la zona que se nombra. Escenas nuevas "photo" y "realmap",
+# gráfico nuevo "tag". Coordenadas del mapa en píxeles de assets/photos/mapa_leonida_gta6mapcity.png.
+MAP_VICE = (2240, 2486); MAP_BELVILLE = (2160, 1754); MAP_KEYLENTO = (1910, 3950)
+MAP_OCEAN = (2950, 2300); MAP_TEQUESTA = (2294, 2762)
+VIDEOS2 += [
+ dict(id="64_npc", title="¿Un NPC de GTA 6 sabe que es un videojuego? #Shorts",
+  desc="Easter egg del NPC que sabe que vive en una simulación en GTA 6: una casa en venta de Belville (sur de Leonard County, al norte de Vice City) con el cartel 'You've got the Dream Job, now get the Dream House'. En el garaje hay un tablero de conspiración con fotos, hilo rojo y notas: 'It's a simulation', '¿Quién es J?', '¿Quién es L?', 'J+L son los únicos libres' y '¿Número 6, qué significa?'. El vecino también anota dobles por la calle, autos que desaparecen y puertas que no abren. Lo encontró Enigma Gaming (21 dic 2026); Rockstar no ha comentado nada. Fuentes: PlayStation LifeStyle y ComingSoon (22 dic 2026). Fotos: Rockstar Games. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #GTA6Secretos",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 npc simulación", "gta 6 npc consciente", "gta 6 belville", "gta 6 secretos", "gta 6 conspiración", "gta 6 jason y lucia", "gta 6 misterio", "gta 6 garaje secreto"],
+  beats=[
+   dict(say="¿Un NPC de GTA 6 sabe que es un videojuego?", scene="garage", fx="title", text="¿UN NPC SABE QUE ES UN *VIDEOJUEGO*?", sfx="boom"),
+   dict(say="Ve a Belville, al norte de Vice City.", scene="realmap", fx="none", to=MAP_BELVILLE + (4.2,), name="BELVILLE", sfx="whoosh"),
+   dict(say="Busca la casa con el cartel de se vende.", scene="garage", fx="alert", head="SE VENDE", lines=["Dream Job...", "...Dream House"], btn="AL GARAJE", sfx="pop"),
+   dict(say="En el garaje hay un tablero con fotos e hilo rojo.", scene="garage", fx="big", label="EN EL GARAJE", value="TABLERO", sub="fotos · hilo rojo · notas", sfx="boom"),
+   dict(say="En el centro dice: es una simulación.", scene="garage", fx="stamp", text="SIMULACIÓN", sfx="slam"),
+   dict(say="Una nota pregunta: ¿quién es J?", scene="photo", img="jason.png", focus=(0.5, 0.35), fx="tag", text="¿QUIÉN ES J?", sfx="pop"),
+   dict(say="Otra: ¿quién es L?", scene="photo", img="lucia_chaqueta.png", focus=(0.5, 0.35), fx="tag", text="¿QUIÉN ES L?", sfx="pop"),
+   dict(say="Y otra dice: J y L son los únicos libres.", scene="photo", img="lucia_boxeo.png", focus=(0.6, 0.4), kb="out", fx="tag", text="J + L: LOS ÚNICOS LIBRES", color="red", sfx="slam"),
+   dict(say="También pregunta: ¿el número 6, qué significa?", scene="garage", fx="big", label="OTRA NOTA", value="Nº 6", sub="¿qué significa?", sfx="boom"),
+   dict(say="Y apunta cosas raras de Leonida.", scene="night", fx="list", items=[("q", "Dobles en la calle"), ("q", "Autos que desaparecen"), ("q", "Puertas que no abren")]),
+   dict(say="Lo encontró Enigma Gaming el 21 de diciembre. Rockstar no ha dicho nada.", scene="garage", fx="achv", head="ENCONTRADO", text="Enigma Gaming · 21 dic", label="SIN RESPUESTA", sfx="pop"),
+   dict(say="¿Sabe algo este vecino?", scene="night", fx="vs", a="SÍ", b="NO", sfx="boom"),
+   CTA2,
+  ]),
+ dict(id="65_vicesquad", title="¿Quién era el topo de la policía de Vice City en GTA 6? #Shorts",
+  desc="Easter egg del Vice Squad en GTA 6: en la comisaría del centro de Vice City, junto a Tequesta, una placa homenajea al Vice Squad (1979-1988), los seis agentes encubiertos que te perseguían con tres estrellas en GTA: Vice City (2002). La placa menciona la Operación Circuit Box (1986): una redada contra la banda de Gonzalez que terminó en una azotea y abrió cinco años de investigación por un topo. Esa azotea es la del Hotel Shelby, en Ocean Beach: el hotel está en obras, trepa la valla, sube por la fachada y toma las escaleras al techo. En la caja eléctrica hay 1.000 dólares y una foto de dos agentes; por detrás se descubre que Reggie era un topo. Fuentes: Gfinity Esports (10 dic 2026), XboxPlay y Gaming Deputy. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #ViceCity",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 vice squad", "gta 6 hotel shelby", "gta 6 circuit box", "gta 6 topo", "gta 6 vice city 2002", "gta 6 secretos", "gta 6 ocean beach", "gta 6 misterio 1986"],
+  beats=[
+   dict(say="¿Quién era el topo de la policía de Vice City?", scene="police", fx="title", text="¿EL *TOPO* DE LA POLICÍA DE VICE CITY?", sfx="boom"),
+   dict(say="Ve a Vice City, a la comisaría del centro.", scene="realmap", fx="none", to=MAP_VICE + (2.6,), name="VICE CITY", sfx="whoosh"),
+   dict(say="Está junto a Tequesta.", scene="realmap", fx="none", to=MAP_TEQUESTA + (5.5,), name="COMISARÍA", sfx="whoosh"),
+   dict(say="Dentro hay una placa del Vice Squad.", scene="police", fx="big", label="UNA PLACA DEL", value="VICE SQUAD", sub="1979 - 1988", sfx="boom"),
+   dict(say="Los agentes que te perseguían en el Vice City de 2002.", scene="police", fx="timeline", points=[("2002", "VICE CITY"), ("2026", "GTA 6")], sfx="riser"),
+   dict(say="Nombra la Operación Circuit Box, de 1986.", scene="police", fx="big", label="1986", value="CIRCUIT BOX", sub="la operación de la placa", sfx="boom"),
+   dict(say="Una redada a los Gonzalez que acabó en una azotea. Y buscaron a un topo cinco años.", scene="night", fx="alert", head="CASO 1986", lines=["Banda Gonzalez", "Acabó en una azotea", "5 años buscando un topo"], btn="INVESTIGAR", sfx="slam"),
+   dict(say="Esa azotea es la del Hotel Shelby, en Ocean Beach.", scene="realmap", fx="none", to=MAP_OCEAN + (5.0,), name="HOTEL SHELBY", sfx="whoosh"),
+   dict(say="Está en obras: trepa la valla y sube por la fachada.", scene="city", fx="steps", head="AL TECHO", steps=["Trepa la valla", "Sube por la fachada", "Llega al techo"], sfx="pop"),
+   dict(say="Abre la caja eléctrica: mil dólares y una foto de dos agentes.", scene="city", fx="list", items=[("ok", "$1.000"), ("ok", "Foto de 2 agentes")]),
+   dict(say="Dale la vuelta a la foto: Reggie era un topo.", scene="police", fx="stamp", text="REGGIE", sfx="slam"),
+   dict(say="¿Lo habías encontrado?", scene="night", fx="vs", a="SÍ", b="NI IDEA", sfx="boom"),
+   CTA2,
+  ]),
+ dict(id="66_casa_jason", title="¿Qué esconde la casa de Jason en GTA 6? #Shorts",
+  desc="Secretos de la casa de Jason en GTA 6: está en Peach Palm Drive, en el noroeste de Key Lento (Mariana County), y es la casa sobre pilotes con una canasta bajo la escalera. En la mesa hay un libro de memorias de Liberty City (Lethal by Design) y en el balcón, junto a las pesas, la revista Body Copy trae un artículo sobre Fabien LaRouche, el profesor de yoga de Amanda en GTA 5. Bajo el piso del cuarto hay dinero escondido y Jason tiene una serpiente llamada Dolores. Al final del capítulo 1 la casa se quema y la zona se llena de policía, pero si vuelves, Dolores sobrevivió y puso huevos. Lee todo antes de terminar el capítulo 1. Fuentes: TheClick, AllThings.How, LeonidaVerse, GMTreks, Esports.gg e Insider Gaming. Fotos: Rockstar Games. Mapa: gta6map.city.",
+  hashtags="#GTA6 #GTAVI #GTA6Español #EasterEggs #Shorts #Jason",
+  tags=TAGS0 + ["gta 6 easter egg", "gta 6 casa de jason", "gta 6 key lento", "gta 6 jason duval", "gta 6 dolores serpiente", "gta 6 secretos", "gta 6 capitulo 1", "gta 6 lethal by design", "gta 6 fabien"],
+  beats=[
+   dict(say="¿Qué esconde la casa de Jason?", scene="photo", img="jason.png", focus=(0.5, 0.3), fx="tag", text="LA CASA DE JASON", sub="¿QUÉ ESCONDE?", sfx="boom"),
+   dict(say="Está en Peach Palm Drive, en Key Lento.", scene="realmap", fx="none", to=MAP_KEYLENTO + (5.0,), name="CASA DE JASON", sfx="whoosh"),
+   dict(say="Es la casa sobre pilotes con una canasta bajo la escalera.", scene="beach", fx="big", label="BÚSCALA", value="PILOTES", sub="canasta bajo la escalera", sfx="boom"),
+   dict(say="En la mesa hay un libro de memorias de Liberty City.", scene="studio", fx="big", label="EN LA MESA", value="LIBERTY CITY", sub="un libro de memorias", sfx="boom"),
+   dict(say="En el balcón, una revista habla de Fabien, el profe de yoga de Amanda en GTA 5.", scene="beach", fx="alert", head="BODY COPY", lines=["Fabien LaRouche", "El profe de yoga", "de Amanda (GTA 5)"], btn="LEER", sfx="pop"),
+   dict(say="Bajo el piso del cuarto hay dinero escondido.", scene="studio", fx="big", label="BAJO EL PISO", value="DINERO", sub="escondido en el cuarto", sfx="boom"),
+   dict(say="Y Jason tiene una serpiente: Dolores.", scene="photo", img="jason.png", focus=(0.4, 0.75), kb="out", fx="tag", text="SU SERPIENTE: DOLORES", sfx="pop"),
+   dict(say="Ojo: al final del capítulo 1, la casa se quema.", scene="police", fx="stamp", text="SE QUEMA", sfx="slam"),
+   dict(say="Si vuelves hay policía. Pero Dolores sobrevivió y puso huevos.", scene="night", fx="list", items=[("no", "Casa quemada"), ("no", "Policía"), ("ok", "Dolores con huevos")]),
+   dict(say="Así que léelo todo antes de terminar el capítulo 1.", scene="beach", fx="title", text="LÉELO *ANTES* DEL CAPÍTULO 2"),
+   dict(say="¿Lo sabías?", scene="night", fx="vs", a="SÍ", b="NI IDEA", sfx="boom"),
+   CTA2,
+  ]),
+]
+PRON = [
+ ("NPC", "ene pe ce"), ("Enigma Gaming", "enigma guéiming"), ("Vice Squad", "váis skuad"), ("Circuit Box", "církit box"),
+ ("Hotel Shelby", "hotel shélbi"), ("Ocean Beach", "óushen bich"), ("Tequesta", "tekésta"), ("Gonzalez", "gonzález"), ("Reggie", "réyi"),
+ ("Peach Palm Drive", "pich palm dráiv"), ("Key Lento", "ki lento"), ("Liberty City", "líberti síti"), ("Fabien", "fabián"),
+ ("Amanda", "amanda"), ("Leonida", "leónida"),
+] + PRON

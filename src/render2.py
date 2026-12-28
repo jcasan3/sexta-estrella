@@ -373,7 +373,92 @@ class Scenes:
 
 SC = Scenes()
 
+# ---------------- fotos y mapa real (v3, 28/12/2026) ----------------
+PHOTOS = os.path.join(ROOT, "assets", "photos")
+MAPFILE = "mapa_leonida_gta6mapcity.png"
+CARD_CY = 760
+_ph = {}
+def photo_assets(name):
+    if name in _ph: return _ph[name]
+    im = Image.open(f"{PHOTOS}/{name}").convert("RGB")
+    s = max(W / im.width, H / im.height) * 1.08
+    bg = im.resize((int(im.width * s) + 2, int(im.height * s) + 2), Image.BILINEAR)
+    bx, by = (bg.width - W) // 2, (bg.height - H) // 2
+    bg = bg.crop((bx, by, bx + W, by + H)).resize((W // 4, H // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.BILINEAR)
+    bg = Image.blend(bg, Image.new("RGB", (W, H), (12, 4, 30)), 0.5).convert("RGBA")
+    cw = 1000; ch = int(cw * im.height / im.width)
+    if ch > 1000: ch = 1000; cw = int(ch * im.width / im.height)
+    mask = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mask).rounded_rectangle([0, 0, cw - 1, ch - 1], radius=34, fill=255)
+    frame = Image.new("RGBA", (cw + 40, ch + 40), (0, 0, 0, 0)); fd = ImageDraw.Draw(frame)
+    fd.rounded_rectangle([4, 4, cw + 35, ch + 35], radius=46, fill=(0, 0, 0, 255))
+    frame = glow(frame, 22, 0.9)
+    ImageDraw.Draw(frame).rounded_rectangle([10, 10, cw + 29, ch + 29], radius=42, outline=YEL + (255,), width=8)
+    _ph[name] = dict(im=im, bg=bg, cw=cw, ch=ch, mask=mask, frame=frame)
+    return _ph[name]
+
+def photo_frame(st, bt):
+    a = photo_assets(st["img"]); im = a["im"]; cw, ch = a["cw"], a["ch"]
+    fr = a["bg"].copy()
+    p = min(1.0, bt / max(0.5, st["dur"])); z = 1.0 + 0.14 * p if st.get("kb", "in") == "in" else 1.14 - 0.14 * p
+    fx_, fy_ = st.get("focus", (0.5, 0.4))
+    sw, sh = im.width / z, im.height / z
+    x0 = min(max(0, fx_ * im.width - sw / 2), im.width - sw); y0 = min(max(0, fy_ * im.height - sh / 2), im.height - sh)
+    card = im.crop((int(x0), int(y0), int(x0 + sw), int(y0 + sh))).resize((cw, ch), Image.BILINEAR).convert("RGBA")
+    card.putalpha(a["mask"])
+    e = ease(min(1, bt / 0.3)); sc = 0.86 + 0.14 * e; yoff = int(80 * (1 - e))
+    fr_ = a["frame"]; cy = CARD_CY + yoff
+    paste(fr, fr_, W / 2, cy, sc, e); paste(fr, card, W / 2, cy, sc, e)
+    if st.get("credit"):
+        d = ImageDraw.Draw(fr); f = F(24, "xbold"); txt = st["credit"]; tw = f.getlength(txt)
+        x1 = W / 2 + cw * sc / 2 - 24; y1 = cy - ch * sc / 2 + 22
+        d.rounded_rectangle([x1 - tw - 22, y1, x1, y1 + 40], radius=14, fill=(0, 0, 0, 150)); d.text((x1 - tw - 11, y1 + 6), txt, font=f, fill=(235, 235, 245, 230))
+    return fr
+
+_mp = {}
+def map_assets():
+    if not _mp:
+        full = Image.open(f"{PHOTOS}/{MAPFILE}").convert("RGB")
+        _mp.update(full=full, half=full.resize((full.width // 2, full.height // 2), Image.LANCZOS), size=full.size)
+    return _mp
+
+def map_view(view):
+    m = map_assets(); MW, MH = m["size"]; cx, cy, z = view
+    wh = MH / z; ww = wh * W / H
+    if ww > MW: ww = MW; wh = ww * H / W
+    x0 = min(max(0, cx - ww / 2), MW - ww); y0 = min(max(0, cy - wh / 2), MH - wh)
+    return x0, y0, ww, wh
+
+def realmap_frame(st, bt, T):
+    m = map_assets(); e = ease(min(1, bt / 1.3))
+    (fx0, fy0, z0), (tx, ty, z1) = st["frm"], st["to"]
+    z = math.exp(lerp(math.log(z0), math.log(z1), e)) * (1 + 0.04 * max(0, bt - 1.3))
+    cx, cy = lerp(fx0, tx, e), lerp(fy0, ty, e)
+    x0, y0, ww, wh = map_view((cx, cy, z))
+    if ww > 1500:
+        src, k = m["half"], 0.5
+    else:
+        src, k = m["full"], 1.0
+    fr = src.crop((int(x0 * k), int(y0 * k), int((x0 + ww) * k), int((y0 + wh) * k))).resize((W, H), Image.BILINEAR).convert("RGBA")
+    d = ImageDraw.Draw(fr)
+    if e > 0.75:
+        a = min(1, (e - 0.75) / 0.25)
+        sx = (tx - x0) / ww * W; sy = (ty - y0) / wh * H
+        for kk in range(2):
+            ph = ((T * 1.2 + kk * 0.5) % 1)
+            r = 30 + 150 * ph
+            d.ellipse([sx - r, sy - r, sx + r, sy + r], outline=YEL + (int(255 * (1 - ph) * a),), width=8)
+        d.ellipse([sx - 24, sy - 24, sx + 24, sy + 24], fill=PINK + (int(255 * a),), outline=WHITE + (int(255 * a),), width=6)
+        if st.get("name"):
+            k_ = ("lbl", st["name"])
+            if k_ not in _mp: _mp[k_] = label(st["name"], PINK).resize((int(label(st["name"], PINK).width * 1.5), int(78 * 1.5)), Image.LANCZOS)
+            lb = _mp[k_]; s_, a_ = slam(bt, 1.05, 0.3)
+            paste(fr, lb, min(max(sx, lb.width / 2 + 30), W - lb.width / 2 - 30), max(260, sy - 140), s_, a_ * a)
+    d.text((40, 1840), "Mapa: gta6map.city", font=F(28, "xbold"), fill=(255, 255, 255, 190), stroke_width=3, stroke_fill=(0, 0, 0, 160))
+    return fr
+
 def background(scene, t, beat_t, pin_state=None):
+    if scene == "photo": return photo_frame(pin_state, beat_t)
+    if scene == "realmap": return realmap_frame(pin_state, beat_t, t)
     if scene == "city":
         c = SC.get("city"); ox = int(200 + 140 * math.sin(t * 0.25))
         fr = c["sky"].crop((ox // 3, 0, ox // 3 + W, H)).copy()
@@ -860,6 +945,10 @@ class Beat:
             c["btn"] = label("SÍGUEME", RED); c["btn"] = c["btn"].resize((c["btn"].width * 2, c["btn"].height * 2), Image.LANCZOS)
             st = Image.new("RGBA", (500, 500), (0, 0, 0, 0)); d = ImageDraw.Draw(st); d.polygon(star_pts(250, 260, 240), fill=YEL, outline=BLACK, width=12)
             f = F(220); d.text((250 - f.getlength("6") / 2, 120), "6", font=f, fill=BLACK); c["star"] = glow(st.resize((330, 330), Image.LANCZOS), 20)
+        if fx == "tag":
+            lb = label(b["text"], {"pink": PINK, "red": RED, "cyan": (0, 150, 200)}.get(b.get("color", "pink"), PINK))
+            c["tag"] = lb.resize((int(lb.width * 1.45), int(lb.height * 1.45)), Image.LANCZOS)
+            if b.get("sub"): c["sub"] = simple(b["sub"], 64, YEL, max_w=900)
         # estado de mapa
         self.pin_state = None
         if b["scene"] == "map":
@@ -874,6 +963,12 @@ class Beat:
 
     def fg(self, fr, t):
         b, c, fx = self.b, self.cache, self.b["fx"]
+        if fx == "tag":
+            ch = photo_assets(b["img"])["ch"] if b.get("img") else 600
+            y = CARD_CY + ch / 2
+            s_, a_ = slam(t, 0.25); paste(fr, c["tag"], W / 2, y, s_, a_)
+            if "sub" in c: paste(fr, c["sub"], W / 2, CARD_CY - ch / 2 - 48, 1, slam(t, 0.45, 0.3)[1])
+            return
         if fx == "title":
             n = len(c["lines"]); hs = sum(l.height for l in c["lines"]) - 20 * (n - 1); y = 700 - hs / 2
             for i, l in enumerate(c["lines"]):
@@ -1074,10 +1169,17 @@ class Beat:
 class Video:
     def __init__(self, v):
         self.v = v; self.durs = json.load(open(f"{ROOT}/build/{v['id']}.json")); self.total = sum(self.durs)
-        self.beats = []; prev = None
+        self.beats = []; prev = None; prev_view = None
         for i, (b, n) in enumerate(zip(v["beats"], self.durs)):
             bt = Beat(b, n, i, prev); self.beats.append(bt)
             if bt.end_pin: prev = bt.end_pin
+            if b["scene"] == "photo":
+                bt.pin_state = dict(img=b["img"], focus=tuple(b.get("focus", (0.5, 0.4))), kb=b.get("kb", "in"), dur=bt.dur, credit=b.get("credit", "Imagen: Rockstar Games"))
+            elif b["scene"] == "realmap":
+                if prev_view is None:
+                    MW_, MH_ = map_assets()["size"]; prev_view = (MW_ / 2, MH_ / 2, 1.0)
+                to = tuple(b["to"]); bt.pin_state = dict(frm=prev_view, to=to, name=b.get("name"))
+                prev_view = (to[0], to[1], to[2] * (1 + 0.04 * max(0, bt.dur - 1.3)))
         self.brand = self.mk_brand()
 
     def mk_brand(self):
