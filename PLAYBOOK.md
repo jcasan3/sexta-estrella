@@ -2,6 +2,11 @@
 
 Canal de Shorts sobre GTA 6 en español neutro/latino. YouTube: @laasextaestrella (UC0DbF4dRYCmkdu-4p8xmp3w), publicado con vidIQ. TikTok lo sube el dueño a mano.
 
+## Enfoque (decidido por Vic el 28/12/2026)
+Todo el contenido es de **easter eggs y posibles easter eggs** de GTA 6: secretos con ubicación exacta, guiños a películas, series y otros juegos, misterios, códigos y teorías de la comunidad. Títulos en pregunta ("¿Dónde está X en GTA 6?", "¿Está Y en GTA 6?"). Nada de guías técnicas ni noticias genéricas. Las teorías y posibles easter eggs se presentan como tales ("la comunidad cree", "sin confirmar").
+
+Imagen del canal: `branding/` (perfil 800x800 y banner 2560x1440, generados con `branding/make_branding.py`).
+
 ## Reglas fijas
 - Solo datos confirmados. Si algo es rumor o reporte, se dice en el vídeo.
 - Sin material de Rockstar (gameplay, tráilers, logo, arte). Gráficos, música y voz propios.
