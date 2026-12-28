@@ -214,6 +214,27 @@
       "via": "vidIQ",
       "style": "v2",
       "note": "programado; subido el 18/12 (tanda 5)"
+    },
+    {
+      "id": "54_paulwalker",
+      "youtubeId": "4IOIp_P4sJg",
+      "publishAt": "2026-12-29T01:00:00Z",
+      "postId": "ba0723cf-adbe-426c-9972-4ed7dd88c4f7",
+      "approved": "2026-12-28"
+    },
+    {
+      "id": "55_dexter",
+      "youtubeId": "42nFe6rgISk",
+      "publishAt": "2026-12-30T01:00:00Z",
+      "postId": "3c930f2c-060e-420d-a988-a1738a0e4a83",
+      "approved": "2026-12-28"
+    },
+    {
+      "id": "52_bigfoot",
+      "youtubeId": "JkGu787EIf8",
+      "publishAt": "2026-12-31T01:00:00Z",
+      "postId": "160d2091-4cb7-4b31-9f2d-1b9a6bc522e2",
+      "approved": "2026-12-28"
     }
   ],
   "topic_ideas_from_vidiq_2026-11-16": [
