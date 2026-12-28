@@ -179,5 +179,34 @@
       "25_consejos",
       "14_dinero"
     ]
+  },
+  "batch_2026-12-28_prueba_v3": {
+    "style": "v3 prueba: fotos del juego aportadas por Vic (Jason, Lucía) y zoom sobre el mapa de Leonida de gta6map.city; voz Kokoro; 2.º vídeo del día a las 13:00 CDMX",
+    "status": "borradores en vidIQ, pendientes del sí de Vic",
+    "commit_videos": "4f5299df0ebd7f7aa0f1ee82c7dcad2612044959",
+    "drafts": [
+      {
+        "id": "64_npc",
+        "postId": "3eb8a5f6-9287-4fe6-9727-bbc871b369b0",
+        "revision": "9e3d7f98",
+        "uploadId": "ebbe95c7-eb94-4501-a3c5-2ed22db15016",
+        "publishAt": "2026-12-29T19:00:00Z"
+      },
+      {
+        "id": "66_casa_jason",
+        "postId": "3f05fec1-1633-4497-8e43-d25124c74cb4",
+        "revision": "2989a5f4",
+        "uploadId": "da47ab94-3f71-4322-baef-dfca64fdb070",
+        "publishAt": "2026-12-30T19:00:00Z"
+      },
+      {
+        "id": "65_vicesquad",
+        "postId": "2bc8230d-7acb-496a-97a4-72bb6db2b599",
+        "revision": "9e8a2a5e",
+        "uploadId": "8b367200-77df-49c1-8177-7da4ffdb7930",
+        "publishAt": "2026-12-31T19:00:00Z"
+      }
+    ],
+    "plan_subidas": "Si Vic aprueba: 29/12 -> 64_npc, 66_casa_jason, 56_gta7; 30/12 -> 65_vicesquad, 49_barco_michael, 53_mandy; 31/12 -> 50, 57, 58; 1/1 -> 59, 60, 61; 2/1 -> 62, 63."
   }
 }
