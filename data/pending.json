@@ -52,7 +52,9 @@
         "revision": "b11a48ba",
         "uploadId": "d4566c3f-3d89-4924-9921-877ec16a3a3f",
         "publishAt": "2027-01-01T01:00:00Z",
-        "voice": "kokoro (la voz premium job_1e730f53 duraba 45 s y no había créditos para montarla)"
+        "voice": "kokoro (la voz premium job_1e730f53 duraba 45 s y no había créditos para montarla)",
+        "status": "publicado",
+        "youtubeId": "Zx1ty4kQmYU"
       },
       {
         "id": "49_barco_michael",
@@ -60,7 +62,9 @@
         "revision": "9e719ba9",
         "uploadId": "7c98bf96-d2a9-4add-9988-b82b5a9ac967",
         "publishAt": "2027-01-02T01:00:00Z",
-        "composeJob": "job_ef81c110-612d-45fa-81cc-308c3330a2dd"
+        "composeJob": "job_ef81c110-612d-45fa-81cc-308c3330a2dd",
+        "status": "publicado",
+        "youtubeId": "fb4LnPvDN98"
       },
       {
         "id": "53_mandy",
@@ -68,7 +72,8 @@
         "revision": "87ba175e",
         "uploadId": "7786594c-ff17-47a4-9494-320c75b2887d",
         "publishAt": "2027-01-03T01:00:00Z",
-        "composeJob": "job_2e0f6ecc-83a7-4ece-a8c9-515b5e7f3cdf"
+        "composeJob": "job_2e0f6ecc-83a7-4ece-a8c9-515b5e7f3cdf",
+        "status": "enviado a YouTube 29/12, reintentando (YouTube limitando peticiones)"
       },
       {
         "id": "50_maquillaje",
