@@ -73,7 +73,8 @@
         "uploadId": "7786594c-ff17-47a4-9494-320c75b2887d",
         "publishAt": "2027-01-03T01:00:00Z",
         "composeJob": "job_2e0f6ecc-83a7-4ece-a8c9-515b5e7f3cdf",
-        "status": "enviado a YouTube 29/12, reintentando (YouTube limitando peticiones)"
+        "status": "publicado",
+        "youtubeId": "0WXGGGN-xcA"
       },
       {
         "id": "50_maquillaje",
