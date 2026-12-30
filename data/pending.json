@@ -83,7 +83,8 @@
         "uploadId": "b876f1fd-d90b-4006-9a2c-251b5d56855b",
         "publishAt": "2027-01-04T01:00:00Z",
         "composeJob": "job_9a78aed5-c920-4260-be27-7733d45d5df9",
-        "status": "enviado a YouTube 30/12, reintentando (YouTube limitando peticiones)"
+        "status": "publicado",
+        "youtubeId": "RaFU9Apah4I"
       }
     ],
     "discarded": [
@@ -132,7 +133,8 @@
         "revision": "23d5c3f5",
         "uploadId": "3ea5e8f2-d2d1-4155-82fb-14a3197bf78e",
         "publishAt": "2027-01-06T01:00:00Z",
-        "status": "enviado a YouTube 30/12, reintentando (YouTube limitando peticiones)"
+        "status": "publicado",
+        "youtubeId": "g1qPENqd3aM"
       },
       {
         "id": "59_tatuaje",
