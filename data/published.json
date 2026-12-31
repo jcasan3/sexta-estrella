@@ -277,6 +277,27 @@
       "publishAt": "2027-01-06T01:00:00Z",
       "postId": "fe9d4416-8c67-4c5d-b793-40b39cc46513",
       "approved": "2026-12-28"
+    },
+    {
+      "id": "59_tatuaje",
+      "youtubeId": "Eckm2GCFQtk",
+      "publishAt": "2027-01-07T01:00:00Z",
+      "postId": "e3f0120b-f059-46e4-90eb-59e86d476ca2",
+      "approved": "2026-12-28"
+    },
+    {
+      "id": "60_vicki",
+      "youtubeId": "jawDSCUa56A",
+      "publishAt": "2027-01-08T01:00:00Z",
+      "postId": "e3ec0b3b-e121-4fe1-b1db-8b19d63341ec",
+      "approved": "2026-12-28"
+    },
+    {
+      "id": "61_pescar",
+      "youtubeId": "6F4nht00aZc",
+      "publishAt": "2027-01-09T01:00:00Z",
+      "postId": "377984d9-5197-4f95-bc98-48fa2fb02696",
+      "approved": "2026-12-28"
     }
   ],
   "topic_ideas_from_vidiq_2026-11-16": [

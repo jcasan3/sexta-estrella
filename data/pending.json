@@ -141,21 +141,27 @@
         "postId": "e3f0120b-f059-46e4-90eb-59e86d476ca2",
         "revision": "e816590d",
         "uploadId": "9ca54903-7070-46af-ac5c-33336fe1586a",
-        "publishAt": "2027-01-07T01:00:00Z"
+        "publishAt": "2027-01-07T01:00:00Z",
+        "status": "publicado",
+        "youtubeId": "Eckm2GCFQtk"
       },
       {
         "id": "60_vicki",
         "postId": "e3ec0b3b-e121-4fe1-b1db-8b19d63341ec",
         "revision": "a5362c44",
         "uploadId": "2b53cdbd-bf46-4408-bc3d-ab472a17427b",
-        "publishAt": "2027-01-08T01:00:00Z"
+        "publishAt": "2027-01-08T01:00:00Z",
+        "status": "publicado",
+        "youtubeId": "jawDSCUa56A"
       },
       {
         "id": "61_pescar",
         "postId": "377984d9-5197-4f95-bc98-48fa2fb02696",
         "revision": "bd394590",
         "uploadId": "ae67aee9-ea85-425f-9234-22364b0709b2",
-        "publishAt": "2027-01-09T01:00:00Z"
+        "publishAt": "2027-01-09T01:00:00Z",
+        "status": "publicado",
+        "youtubeId": "6F4nht00aZc"
       },
       {
         "id": "62_casa_ovni",
