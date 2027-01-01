@@ -1,5 +1,5 @@
 {
-  "status": "aprobado por Vic el 28/12; publicando 3 al día (send_later trig_01NSoF5qBLznZ3x2JzfbcBrs)",
+  "status": "Lotes aprobados del 28/12 terminados (programados hasta el 11 ene). Sin borradores pendientes de publicar.",
   "batch_2026-12-19": {
     "style": "v2.5 (voz premium vidIQ en 48-53 y 54; Kokoro en 55 y 56)",
     "note": "El 22/12 Vic pidió sustituir 47_estiercol, 48_xbox_logro y 51_vodka por 54, 55 y 56. Los borradores viejos de 47/48/51 siguen en vidIQ pero NO se publican. El 26/12 se volvieron a poner las horas de 52/49/53/50 (se habían perdido).",
@@ -112,7 +112,8 @@
         "publishAt": "2026-12-29T01:00:00Z",
         "composeJob": "job_4221705b-1689-41a4-b3b6-a2c7d5da271f"
       }
-    ]
+    ],
+    "terminado": "2027-01-01: todos los aprobados publicados"
   },
   "batch_2026-12-26": {
     "style": "v2.6 (Kokoro; mapa en la frase 2, gráfico steps, fondos lake y garage)",
@@ -168,16 +169,21 @@
         "postId": "26ea24a4-05d2-41a8-a806-8c12cf4cf8cd",
         "revision": "b193c1c6",
         "uploadId": "16258e66-e05d-4752-927a-1475bfea2cb7",
-        "publishAt": "2027-01-10T01:00:00Z"
+        "publishAt": "2027-01-10T01:00:00Z",
+        "status": "publicado",
+        "youtubeId": "XrEHugs3qmY"
       },
       {
         "id": "63_asesino",
         "postId": "357f4f32-821d-4376-aa9d-4ab15c6ba9cf",
         "revision": "2e2202f9",
         "uploadId": "c99d29b2-3230-47bb-9320-edbf1778f3bd",
-        "publishAt": "2027-01-11T01:00:00Z"
+        "publishAt": "2027-01-11T01:00:00Z",
+        "status": "publicado",
+        "youtubeId": "ZLn8HvoHUGE"
       }
-    ]
+    ],
+    "terminado": "2027-01-01: todos los aprobados publicados"
   },
   "history_2026_12_13": {
     "note": "Lote 13-19 dic + extras + 31/33/35/25/14: aprobados por Vic el 14/12; todos subidos a YouTube y programados hasta el 28/12 01:00 UTC (ver published.json).",
