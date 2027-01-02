@@ -1,5 +1,5 @@
 {
-  "status": "Lotes aprobados del 28/12 terminados (programados hasta el 11 ene). Sin borradores pendientes de publicar.",
+  "status": "Lote 11-17 ene (70-76) en borradores esperando el sí de Vic (enviado el 2/1/2027).",
   "batch_2026-12-19": {
     "style": "v2.5 (voz premium vidIQ en 48-53 y 54; Kokoro en 55 y 56)",
     "note": "El 22/12 Vic pidió sustituir 47_estiercol, 48_xbox_logro y 51_vodka por 54, 55 y 56. Los borradores viejos de 47/48/51 siguen en vidIQ pero NO se publican. El 26/12 se volvieron a poner las horas de 52/49/53/50 (se habían perdido).",
@@ -251,5 +251,74 @@
       "68_silenthill": "2 ene",
       "69_portal": "3 ene"
     }
+  },
+  "batch_2027-01-02": {
+    "style": "v3.1 (Kokoro; mapa en la frase 2, fotos del juego, 26-30 s)",
+    "commit_videos": "26440fdc6a7cd178f2032fef7eaec6b570026a55",
+    "drafts": [
+      {
+        "id": "70_satan",
+        "postId": "73785cff-2e57-42e3-ae8e-1dc573867130",
+        "revision": "633297a8",
+        "uploadId": "0e750cf2-5792-4c4c-9548-f397879c311f",
+        "publishAt": "2027-01-12T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "73_stranger",
+        "postId": "b5a2e532-d82c-4f9d-92b2-ead14da4089d",
+        "revision": "a34714e3",
+        "uploadId": "2e4ef731-0d18-4aec-9e5d-18064d820724",
+        "publishAt": "2027-01-13T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "71_llorona",
+        "postId": "5e196d13-14c7-4ddd-8bc1-7e0fc32710fc",
+        "revision": "5381aa3e",
+        "uploadId": "a63f9f39-fe7c-453a-a359-7f0210cdd8ad",
+        "publishAt": "2027-01-14T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "75_arthur",
+        "postId": "15e9124d-8ff6-4a39-ac4e-5d478d537193",
+        "revision": "2b19d7d0",
+        "uploadId": "67b53d27-7f5f-4aac-a8f6-384a51bdde85",
+        "publishAt": "2027-01-15T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "72_kraken",
+        "postId": "36a650db-8529-4df9-983a-cf321f106c2d",
+        "revision": "64caca92",
+        "uploadId": "bb506191-7122-4860-9f37-9c8faccbe5ed",
+        "publishAt": "2027-01-16T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "74_faro",
+        "postId": "13845b03-90a2-49f9-be47-ca43149fe785",
+        "revision": "54fe7779",
+        "uploadId": "0b34cb93-8489-4db6-aeed-8a53102812fb",
+        "publishAt": "2027-01-17T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      },
+      {
+        "id": "76_perro",
+        "postId": "93f4c710-794c-4d88-9ef5-6da5551b3e53",
+        "revision": "2349b011",
+        "uploadId": "a6dcdd01-c73d-41f7-9fae-53a00b1612dd",
+        "publishAt": "2027-01-18T01:00:00Z",
+        "voice": "kokoro",
+        "status": "borrador"
+      }
+    ]
   }
 }
