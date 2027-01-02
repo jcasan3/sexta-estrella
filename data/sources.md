@@ -220,3 +220,27 @@
 - 62_casa_ovni: PC Gamer (20 nov) https://pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much ; PlayStation LifeStyle (22 dic) https://www.playstationlifestyle.net/2026/12/22/gta-6-creepiest-npc-easter-egg-location . "J+L are the only free ones": solo PSLS (citado).
 - 63_asesino: Gfinity Esports (25 nov) https://www.gfinityesports.com/article/gta-6-how-to-find-the-port-gellhorn-serial-killer ; Vice (13 dic, enlace arriba). "Acechaba a Lucía desde el principio": Vice (citado).
 - Descartados: evento de Navidad en Key Lento (Rockstar no ha confirmado nada; Dot Esports, 22 dic) y la influencer y la anaconda (las fuentes no coinciden en el lugar).
+
+## Lote 11-17 ene 2027 (v3.1), consultado el 2/1/2027
+### 70_satan
+- Casa "Circles of Hell" en Gellhorn Ave (norte de Port Gellhorn), "Welcome to the Hell hole", capítulo 2+, solo, 0-4 h con luz roja en el garaje; Beelzebub y Dave, furgoneta, hoguera; Satán vulnerable con la barra en rojo; premios Hellspawn Comshot 12, vida máxima, camiseta, tatuajes, furgoneta: https://www.dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn (26/11/2026)
+- Norte de Port Gellhorn, garaje con luz roja ~1 h, "Having Fun?", "Get In", "Look Into the Fire", The Pretender, mismos premios: https://gtabase.com/gta-6/articles/how-to-fight-satan-in-gta-6 (sin fecha)
+### 71_llorona
+- Sassafrass Road en el cruce del tren, al norte de Bret's Killtelligence Provisions (Lummox County), de noche (1-4 h), Split Up, auto propio, niebla verde, motor, mujer en el cofre, Call Out, llanto por la radio, asiento del copiloto, auto embrujado: https://www.gtabase.com/gta-6/articles/how-to-trigger-the-haunted-car-easter-egg-in-gta-6 (sin fecha)
+- Mismo lugar y horario (1-4 h), pasos, sustos posteriores (maletero, faros, copiloto), apodo "La Llorona" de la comunidad, Rockstar no le ha puesto nombre: https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f (30/11, act. 15/12/2026)
+### 72_kraken
+- Fondo del mar al sureste de Gloriana Key, barco con equipo de buceo desde sus muelles, tentáculos alrededor de un barco hundido, estructura de acero de una antigua atracción, sin premio: https://www.noobfeed.com/articles/gta-6-kraken-easter-egg (29/11/2026) y https://xboxplay.games/gta-6/gta-6-kraken-easter-egg-location-how-to-find-map-77584 (25/11/2026); KeenGamer (22/12/2026) lo sitúa igual.
+### 73_stranger
+- Manifest Canyon (entre Kelly y Lummox County, NE de Port Gellhorn): túnel del tren, grieta con luz roja, túnel con luz rosa; 42 rayas como la cueva de Max (Stranger Things 5), fogata, bici (Lucía puede salir en ella), carta Chrissie (NINE1NINE Dancers), botín ~1.800 $, cadena y grieta con luz blanca y azul: https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave (17/12/2026)
+- Manifest Canyon, Kelly County, grieta junto al túnel del tren, campamento, pared que recuerda la guarida de Max: https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/ (22/12/2026)
+### 74_faro
+- Faro en Little Hardin Island (noreste de Leonard County), desde las 22 h dos fantasmas discuten y uno cae; diario en la casa en ruinas de la isla al noroeste; barco con buceo al este, niebla y tormenta, detector de metales, Cuchillo Maldito en un naufragio; tras la 1 h, barco fantasma al NE con binoculares: https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/ (26/11/2026)
+- St. Lucia Lighthouse, Little Hardin Island, de noche, barco fantasma y Cuchillo Maldito: https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/ (22/12/2026)
+### 75_arthur
+- Frontier Adventure Golf, sur de Waning Sands (Leonard County), saltar la taquilla, chihuahua con figurita de Arthur Morgan (Ride'Em Chihuahua), estudiarlo para la colección; sin misiones previas: https://beebom.com/gta-6-tiny-arthur-morgan-easter-egg/ (22/11/2026)
+- Chihuahua en Frontier Adventure Golf (Waning Sands) y sombrero de vaquero en una venta de garaje de Port Gellhorn (Orchard Avenue): https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/ (22/12/2026); venta de garaje también en https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida (26/11/2026)
+### 76_perro
+- Mar abierto (Gambit Bay, al oeste de Key Lento), dejar el barco y nadar, Cool Dog con lentes y chaleco en moto acuática, isla de los perros, cartera de ~1.200 $, la isla no se marca en el mapa: https://beebom.com/gta-6-jet-ski-dog/ (20/11/2026)
+- Gambit Bay, cartera de 1.218 $, caja con lentes deportivos junto al barco volcado, no siempre aparece: https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-jet-ski-dog-and-dog-island/ (21/12/2026)
+- Mapa: coordenadas aproximadas por zona en assets/photos/mapa_leonida_gta6mapcity.png (Port Gellhorn, Lummox County, Gloriana Key, Kelly County, NE de Leonard County, Waning Sands, oeste de Key Lento).
+- Descartado: easter egg de SAW en Hyde Island (es el mismo evento que 33_hyde, ya publicado).

@@ -78,3 +78,16 @@
 ## Hipótesis lote 4-10 ene (v2.6)
 - Cambios: mapa con ubicación siempre en la frase 2 (antes del segundo ~5); pasos numerados en pantalla (gráfico "steps"); fondos "lake" y "garage"; 7 secretos/guías; voz Kokoro (sin créditos para la premium).
 - Hipótesis: % visto medio del lote ≥ 65 % (secretos v2.4: 67 % de media, lote completo 59 %) y ≥ 800 vistas de media a los 3 días. Además, comparar con el lote v2.5 (voz premium) a igualdad de tema. Comprobar el 16/1.
+
+- **Resultado v2.5 (2/1):** NO CONFIRMADA por ahora. Voz premium: Paul Walker 49,1 %, Pie Grande 51,2 %; Kokoro en la misma semana: Dexter 65,7 %. Faltan datos del barco de Michael y Mandy (revisar el 9/1). La comparación con/sin "Sígueme" no se pudo hacer (47, 48 y 51 se sustituyeron).
+
+## 2027-01-02: informe semanal 7 (ver data/reports/2027-01-02.md)
+- 15.581 vistas públicas (+7.100 en la semana), 11 suscriptores. Los easter eggs diarios a las 19:00 CDMX siguen en 700-1.100 vistas; una teoría (pista de GTA 7) hizo 1.073 el primer día.
+- Tanda v3 de Vic (fotos + mapa), 6 vídeos subidos el 28/12 casi a la vez: 57,7 % visto de media (v2.5-2.6 misma semana: 55,3 %), pero 126-377 vistas. Publicar varios el mismo día y fuera de las 19:00 hunde las vistas: uno al día.
+- Más de 35 s = peor % visto (49-51 %); los mejores son de 28-32 s.
+- Título sin "¿" ni el nombre del secreto ("Un payaso asesino en GTA6?"): la peor retención de la tanda v3.
+- Demanda: "cómo hacer el easter egg" (alien, Vice City, portal) es lo que más se busca en español.
+
+## Hipótesis lote 11-17 ene (v3.1)
+- Cambios: estilo v3 en los 7 (zoom al mapa en la frase 2, fotos del juego en 6 de 7); más cortos: 10-11 frases, 26-30 s (antes 32-38 s); gancho de 6-7 palabras.
+- Hipótesis: % visto medio del lote ≥ 62 % (v3 de Vic: 57,7 %; v2.5-2.6: 55,3 %) y ≥ 800 vistas de media a los 3 días, publicando uno al día a las 19:00 CDMX. Comprobar el 23/1.
